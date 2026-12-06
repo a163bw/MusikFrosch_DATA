@@ -1,7 +1,7 @@
 
 ===== MusikFrosch =====
-Run ID:             2026-12-06_15-55-12
-Current date/time:  Sun  6 Dec 15:55:12 CET 2026
+Run ID:             2026-12-06_19-08-13
+Current date/time:  Sun  6 Dec 19:08:13 CET 2026
 Host:               edge13-1
 User:               a163
 Project:            /home/a163/Repositories/musikfrosch
@@ -9,12 +9,12 @@ Data:               /home/a163/Repositories/MusikFrosch_DATA
 Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 
 ===== Running _main_.py =====
-|CREATE_Log                                                         261206-15_55_14|
+|CREATE_Log                                                         261206-19_08_15|
 |Work directory: /home/a163/Repositories/musikfrosch                               |
 |Running script: _main_.py                                                         |
 |Spotify token                                                 |nam:Musik|typ: user|
-scrapeSide:   0%|          | 0/7 [00:00<?, ?it/s]scrapeSide:  14%|█▍        | 1/7 [00:00<00:05,  1.04it/s]scrapeSide:  29%|██▊       | 2/7 [00:01<00:04,  1.24it/s]scrapeSide:  43%|████▎     | 3/7 [00:06<00:10,  2.51s/it]scrapeSide:  57%|█████▋    | 4/7 [00:08<00:06,  2.25s/it]scrapeSide:  71%|███████▏  | 5/7 [00:09<00:03,  1.94s/it]scrapeSide:  86%|████████▌ | 6/7 [00:11<00:02,  2.10s/it]scrapeSide: 100%|██████████| 7/7 [00:12<00:00,  1.79s/it]scrapeSide: 100%|██████████| 7/7 [00:12<00:00,  1.86s/it]
-scrapeEvent:   0%|          | 0/981 [00:00<?, ?it/s]scrapeEvent:   2%|▏         | 24/981 [00:00<00:16, 58.15it/s]scrapeEvent:   3%|▎         | 30/981 [00:00<00:28, 33.62it/s]scrapeEvent:   6%|▌         | 54/981 [00:02<00:43, 21.30it/s]scrapeEvent:  10%|▉         | 96/981 [00:02<00:24, 36.65it/s]scrapeEvent:  12%|█▏        | 117/981 [00:04<00:36, 23.45it/s]scrapeEvent:  13%|█▎        | 131/981 [00:05<00:39, 21.48it/s]scrapeEvent:  16%|█▌        | 158/981 [00:05<00:28, 29.13it/s]scrapeEvent:  17%|█▋        | 165/981 [00:06<00:30, 27.07it/s]scrapeEvent:  28%|██▊       | 278/981 [00:06<00:09, 73.11it/s]scrapeEvent:  30%|██▉       | 290/981 [00:07<00:12, 57.26it/s]scrapeEvent:  34%|███▎      | 330/981 [00:07<00:08, 74.39it/s]scrapeEvent:  35%|███▌      | 345/981 [00:08<00:16, 38.79it/s]scrapeEvent:  41%|████      | 401/981 [00:09<00:10, 57.24it/s]scrapeEvent:  49%|████▊     | 478/981 [00:09<00:06, 76.48it/s]scrapeEvent:  52%|█████▏    | 507/981 [00:10<00:07, 66.08it/s]scrapeEvent:  53%|█████▎    | 516/981 [00:11<00:08, 52.14it/s]scrapeEvent:  55%|█████▌    | 541/981 [00:12<00:12, 34.08it/s]scrapeEvent:  67%|██████▋   | 660/981 [00:13<00:04, 67.36it/s]scrapeEvent:  70%|███████   | 688/981 [00:13<00:03, 73.95it/s]scrapeEvent:  72%|███████▏  | 710/981 [00:14<00:04, 56.99it/s]scrapeEvent:  77%|███████▋  | 754/981 [00:14<00:03, 67.41it/s]scrapeEvent:  83%|████████▎ | 811/981 [00:15<00:02, 84.31it/s]scrapeEvent:  93%|█████████▎| 914/981 [00:15<00:00, 141.98it/s]scrapeEvent:  96%|█████████▌| 937/981 [00:16<00:00, 95.47it/s] scrapeEvent: 100%|██████████| 981/981 [00:16<00:00, 60.35it/s]
+scrapeSide:   0%|          | 0/7 [00:00<?, ?it/s]scrapeSide:  14%|█▍        | 1/7 [00:01<00:07,  1.28s/it]scrapeSide:  29%|██▊       | 2/7 [00:01<00:04,  1.05it/s]scrapeSide:  43%|████▎     | 3/7 [00:06<00:10,  2.53s/it]scrapeSide:  57%|█████▋    | 4/7 [00:08<00:07,  2.36s/it]scrapeSide:  71%|███████▏  | 5/7 [00:10<00:04,  2.05s/it]scrapeSide:  86%|████████▌ | 6/7 [00:12<00:02,  2.18s/it]scrapeSide: 100%|██████████| 7/7 [00:13<00:00,  1.82s/it]scrapeSide: 100%|██████████| 7/7 [00:13<00:00,  1.93s/it]
+scrapeEvent:   0%|          | 0/981 [00:00<?, ?it/s]scrapeEvent:   3%|▎         | 29/981 [00:00<00:29, 32.11it/s]scrapeEvent:   3%|▎         | 33/981 [00:01<00:50, 18.74it/s]scrapeEvent:   7%|▋         | 66/981 [00:02<00:30, 29.93it/s]scrapeEvent:  11%|█         | 109/981 [00:02<00:15, 56.81it/s]scrapeEvent:  12%|█▏        | 120/981 [00:03<00:22, 38.96it/s]scrapeEvent:  15%|█▍        | 144/981 [00:04<00:34, 24.21it/s]scrapeEvent:  26%|██▌       | 257/981 [00:05<00:11, 64.87it/s]scrapeEvent:  27%|██▋       | 269/981 [00:07<00:19, 36.18it/s]scrapeEvent:  29%|██▉       | 288/981 [00:07<00:17, 40.64it/s]scrapeEvent:  39%|███▊      | 379/981 [00:07<00:08, 72.26it/s]scrapeEvent:  42%|████▏     | 408/981 [00:08<00:07, 72.73it/s]scrapeEvent:  43%|████▎     | 419/981 [00:08<00:09, 62.28it/s]scrapeEvent:  44%|████▎     | 428/981 [00:08<00:10, 53.24it/s]scrapeEvent:  52%|█████▏    | 515/981 [00:09<00:05, 86.91it/s]scrapeEvent:  54%|█████▎    | 525/981 [00:09<00:06, 71.17it/s]scrapeEvent:  67%|██████▋   | 657/981 [00:12<00:05, 62.21it/s]scrapeEvent:  72%|███████▏  | 708/981 [00:13<00:05, 53.58it/s]scrapeEvent:  77%|███████▋  | 755/981 [00:13<00:03, 66.45it/s]scrapeEvent:  78%|███████▊  | 767/981 [00:14<00:03, 60.15it/s]scrapeEvent:  80%|████████  | 788/981 [00:15<00:05, 36.72it/s]scrapeEvent:  91%|█████████ | 888/981 [00:16<00:01, 73.57it/s]scrapeEvent:  93%|█████████▎| 908/981 [00:16<00:01, 63.38it/s]scrapeEvent:  98%|█████████▊| 960/981 [00:17<00:00, 69.28it/s]scrapeEvent: 100%|██████████| 981/981 [00:17<00:00, 56.94it/s]
 |Event result report                                                               |
 | Domain                         | Event pages | Successful | Failed | Ratio |
 | ------------------------------ | ----------- | ---------- | ------ | ----- |
@@ -137,8 +137,9 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 |failed links:                                                                     |
 |https://www.universe.com/events/herz-uber-kopf-tourdates-2027-tickets-QGCFR1|
 |https://www.universe.com/events/yannick-de-la-peche-danke-mama-tickets-NV845W|
-addArtist:   0%|          | 0/944 [00:00<?, ?it/s]addArtist:  73%|███████▎  | 686/944 [00:05<00:01, 131.60it/s]addArtist: 100%|██████████| 944/944 [00:05<00:00, 181.01it/s]
-addTracksOfArtist:   0%|          | 0/944 [00:00<?, ?it/s]addTracksOfArtist:   1%|          | 10/944 [00:05<08:02,  1.93it/s]
+addArtist:   0%|          | 0/944 [00:00<?, ?it/s]addArtist:  85%|████████▌ | 807/944 [00:00<00:00, 1076.93it/s]addArtist: 100%|██████████| 944/944 [00:00<00:00, 1258.10it/s]
+addTracksOfArtist:   0%|          | 0/944 [00:00<?, ?it/s]addTracksOfArtist:   1%|          | 11/944 [00:00<00:52, 17.86it/s]addTracksOfArtist:   2%|▏         | 16/944 [00:01<01:07, 13.83it/s]addTracksOfArtist:   5%|▌         | 51/944 [00:01<00:22, 40.01it/s]addTracksOfArtist:   7%|▋         | 70/944 [00:02<00:31, 28.18it/s]addTracksOfArtist:   8%|▊         | 79/944 [00:03<00:33, 25.95it/s]addTracksOfArtist:   9%|▉         | 85/944 [00:03<00:39, 21.63it/s]addTracksOfArtist:  13%|█▎        | 127/944 [00:04<00:27, 30.23it/s]addTracksOfArtist:  18%|█▊        | 172/944 [00:05<00:16, 45.58it/s]addTracksOfArtist:  20%|█▉        | 185/944 [00:05<00:18, 41.56it/s]addTracksOfArtist:  20%|██        | 193/944 [00:05<00:21, 34.96it/s]addTracksOfArtist:  22%|██▏       | 205/944 [00:06<00:28, 25.64it/s]addTracksOfArtist:  24%|██▎       | 223/944 [00:07<00:24, 28.92it/s]addTracksOfArtist:  27%|██▋       | 252/944 [00:07<00:18, 37.50it/s]addTracksOfArtist:  31%|███       | 291/944 [00:08<00:13, 49.85it/s]addTracksOfArtist:  31%|███▏      | 297/944 [00:08<00:17, 36.91it/s]addTracksOfArtist:  52%|█████▏    | 488/944 [00:09<00:03, 137.80it/s]addTracksOfArtist:  59%|█████▊    | 554/944 [00:09<00:02, 137.58it/s]addTracksOfArtist:  60%|██████    | 571/944 [00:10<00:03, 101.52it/s]addTracksOfArtist:  62%|██████▏   | 583/944 [00:10<00:04, 81.50it/s] addTracksOfArtist:  63%|██████▎   | 592/944 [00:11<00:05, 63.52it/s]addTracksOfArtist:  63%|██████▎   | 599/944 [00:12<00:08, 40.94it/s]addTracksOfArtist:  66%|██████▋   | 626/944 [00:12<00:07, 41.83it/s]addTracksOfArtist:  71%|███████▏  | 674/944 [00:13<00:05, 50.39it/s]addTracksOfArtist:  79%|███████▉  | 748/944 [00:13<00:02, 74.67it/s]addTracksOfArtist:  84%|████████▍ | 797/944 [00:14<00:02, 69.04it/s]addTracksOfArtist:  85%|████████▌ | 807/944 [00:15<00:02, 56.61it/s]addTracksOfArtist: 100%|██████████| 944/944 [00:15<00:00, 61.74it/s]
+addTrackListOfEvents:   0%|          | 0/944 [00:00<?, ?it/s]addTrackListOfEvents: 100%|██████████| 944/944 [00:00<00:00, 17302.98it/s]
 Traceback (most recent call last):
   File "/home/a163/Repositories/musikfrosch/.venv/lib/python3.12/site-packages/urllib3/connectionpool.py", line 540, in _make_request
     response = conn.getresponse()
@@ -194,14 +195,15 @@ urllib3.exceptions.ReadTimeoutError: HTTPSConnectionPool(host='api.spotify.com',
 During handling of the above exception, another exception occurred:
 
 Traceback (most recent call last):
-  File "/home/a163/Repositories/musikfrosch/_main_.py", line 61, in <module>
-    cd.addTracksOfArtist('FroschData_03', 'FroschData_06')
-  File "/home/a163/Repositories/musikfrosch/class_dictionary.py", line 692, in addTracksOfArtist
-    search_response = (SP_a163.sp.artist_top_tracks(dict_artist['id'], country='GE')['tracks'])
-                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/a163/Repositories/musikfrosch/.venv/lib/python3.12/site-packages/spotipy/client.py", line 449, in artist_top_tracks
-    return self._get("artists/" + trid + "/top-tracks", country=country)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/a163/Repositories/musikfrosch/_main_.py", line 71, in <module>
+    df_playlist = SP_a163.get_playlist_ID()
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/a163/Repositories/musikfrosch/spotypys.py", line 148, in get_playlist_ID
+    list_playlist = self.sp.current_user_playlists() or {}
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/a163/Repositories/musikfrosch/.venv/lib/python3.12/site-packages/spotipy/client.py", line 658, in current_user_playlists
+    return self._get("me/playlists", limit=limit, offset=offset)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/home/a163/Repositories/musikfrosch/.venv/lib/python3.12/site-packages/spotipy/client.py", line 321, in _get
     return self._internal_call("GET", url, payload, kwargs)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -219,9 +221,9 @@ Traceback (most recent call last):
 requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api.spotify.com', port=443): Read timed out. (read timeout=5)
 ERROR: _main_.py failed with exit code 1; continuing with next Python job.
 Run completed with one or more errors.
-2026-12-06 15:55:55+0100 Current time:      Sun  6 Dec 15:55:55 CET 2026
-2026-12-06 15:55:55+0100 Selected window:   provided wake-up timestamp
-2026-12-06 15:55:55+0100 Next wake-up time: Sun  6 Dec 18:57:00 CET 2026
+2026-12-06 19:09:09+0100 Current time:      Sun  6 Dec 19:09:09 CET 2026
+2026-12-06 19:09:09+0100 Selected window:   provided wake-up timestamp
+2026-12-06 19:09:09+0100 Next wake-up time: Sun  6 Dec 21:55:00 CET 2026
 rtcwake: assuming RTC uses UTC ...
-rtcwake: wakeup using /dev/rtc0 at Sun Dec  6 17:57:00 2026
-2026-12-06 15:55:55+0100 rtcwake completed successfully.
+rtcwake: wakeup using /dev/rtc0 at Sun Dec  6 20:55:00 2026
+2026-12-06 19:09:09+0100 rtcwake completed successfully.
