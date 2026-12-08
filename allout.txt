@@ -1,7 +1,7 @@
 
 ===== MusikFrosch =====
-Run ID:             2026-12-08_14-28-13
-Current date/time:  Tue  8 Dec 14:28:13 CET 2026
+Run ID:             2026-12-08_19-05-13
+Current date/time:  Tue  8 Dec 19:05:13 CET 2026
 Host:               edge13-1
 User:               a163
 Project:            /home/a163/Repositories/musikfrosch
@@ -9,12 +9,12 @@ Data:               /home/a163/Repositories/MusikFrosch_DATA
 Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 
 ===== Running _main_.py =====
-|CREATE_Log                                                         261208-14_28_15|
+|CREATE_Log                                                         261208-19_05_15|
 |Work directory: /home/a163/Repositories/musikfrosch                               |
 |Running script: _main_.py                                                         |
 |Spotify token                                                 |nam:Musik|typ: user|
-scrapeSide:   0%|          | 0/7 [00:00<?, ?it/s]scrapeSide:  14%|█▍        | 1/7 [00:00<00:05,  1.05it/s]scrapeSide:  29%|██▊       | 2/7 [00:01<00:03,  1.26it/s]scrapeSide:  43%|████▎     | 3/7 [00:05<00:09,  2.42s/it]scrapeSide:  57%|█████▋    | 4/7 [00:08<00:06,  2.27s/it]scrapeSide:  71%|███████▏  | 5/7 [00:09<00:03,  1.85s/it]scrapeSide:  86%|████████▌ | 6/7 [00:11<00:02,  2.00s/it]scrapeSide: 100%|██████████| 7/7 [00:12<00:00,  1.69s/it]scrapeSide: 100%|██████████| 7/7 [00:12<00:00,  1.78s/it]
-scrapeEvent:   0%|          | 0/985 [00:00<?, ?it/s]scrapeEvent:   3%|▎         | 30/985 [00:00<00:06, 148.63it/s]scrapeEvent:   6%|▋         | 63/985 [00:01<00:17, 53.14it/s] scrapeEvent:   8%|▊         | 75/985 [00:01<00:28, 32.20it/s]scrapeEvent:   9%|▉         | 91/985 [00:02<00:25, 34.40it/s]scrapeEvent:  11%|█         | 108/985 [00:02<00:20, 42.54it/s]scrapeEvent:  13%|█▎        | 126/985 [00:02<00:20, 42.75it/s]scrapeEvent:  23%|██▎       | 231/985 [00:03<00:05, 129.79it/s]scrapeEvent:  26%|██▌       | 252/985 [00:03<00:09, 81.03it/s] scrapeEvent:  30%|██▉       | 292/985 [00:04<00:08, 85.69it/s]scrapeEvent:  37%|███▋      | 364/985 [00:04<00:06, 100.21it/s]scrapeEvent:  38%|███▊      | 378/985 [00:05<00:07, 83.38it/s] scrapeEvent:  47%|████▋     | 467/985 [00:05<00:05, 101.88it/s]scrapeEvent:  49%|████▉     | 483/985 [00:06<00:05, 98.69it/s] scrapeEvent:  58%|█████▊    | 567/985 [00:06<00:03, 131.01it/s]scrapeEvent:  61%|██████    | 600/985 [00:06<00:03, 117.78it/s]scrapeEvent:  63%|██████▎   | 624/985 [00:07<00:04, 87.81it/s] scrapeEvent:  77%|███████▋  | 756/985 [00:08<00:01, 122.57it/s]scrapeEvent:  83%|████████▎ | 816/985 [00:09<00:02, 80.88it/s] scrapeEvent:  86%|████████▋ | 852/985 [00:11<00:02, 52.32it/s]scrapeEvent:  87%|████████▋ | 861/985 [00:12<00:02, 44.58it/s]scrapeEvent:  93%|█████████▎| 919/985 [00:13<00:01, 39.56it/s]scrapeEvent:  98%|█████████▊| 964/985 [00:15<00:00, 35.34it/s]scrapeEvent: 100%|██████████| 985/985 [00:15<00:00, 63.96it/s]
+scrapeSide:   0%|          | 0/7 [00:00<?, ?it/s]scrapeSide:  14%|█▍        | 1/7 [00:00<00:04,  1.23it/s]scrapeSide:  29%|██▊       | 2/7 [00:01<00:03,  1.35it/s]scrapeSide:  43%|████▎     | 3/7 [00:05<00:09,  2.43s/it]scrapeSide:  57%|█████▋    | 4/7 [00:07<00:05,  1.94s/it]scrapeSide:  71%|███████▏  | 5/7 [00:08<00:03,  1.77s/it]scrapeSide:  86%|████████▌ | 6/7 [00:11<00:01,  1.99s/it]scrapeSide: 100%|██████████| 7/7 [00:12<00:00,  1.75s/it]scrapeSide: 100%|██████████| 7/7 [00:12<00:00,  1.75s/it]
+scrapeEvent:   0%|          | 0/985 [00:00<?, ?it/s]scrapeEvent:   4%|▍         | 39/985 [00:00<00:23, 39.85it/s]scrapeEvent:   5%|▍         | 45/985 [00:01<00:38, 24.69it/s]scrapeEvent:   9%|▉         | 89/985 [00:02<00:19, 47.15it/s]scrapeEvent:  11%|█         | 105/985 [00:02<00:22, 38.49it/s]scrapeEvent:  15%|█▍        | 143/985 [00:03<00:20, 40.55it/s]scrapeEvent:  24%|██▎       | 232/985 [00:04<00:10, 69.01it/s]scrapeEvent:  32%|███▏      | 316/985 [00:04<00:06, 110.30it/s]scrapeEvent:  36%|███▌      | 350/985 [00:04<00:05, 118.71it/s]scrapeEvent:  38%|███▊      | 375/985 [00:06<00:11, 54.22it/s] scrapeEvent:  42%|████▏     | 417/985 [00:06<00:09, 61.93it/s]scrapeEvent:  44%|████▎     | 429/985 [00:08<00:16, 34.50it/s]scrapeEvent:  45%|████▌     | 444/985 [00:09<00:16, 32.72it/s]scrapeEvent:  48%|████▊     | 474/985 [00:13<00:32, 15.53it/s]scrapeEvent:  55%|█████▌    | 542/985 [00:13<00:14, 30.07it/s]scrapeEvent:  59%|█████▉    | 586/985 [00:13<00:10, 39.14it/s]scrapeEvent:  61%|██████▏   | 604/985 [00:14<00:09, 40.09it/s]scrapeEvent:  71%|███████▏  | 703/985 [00:16<00:06, 42.52it/s]scrapeEvent:  80%|███████▉  | 785/985 [00:16<00:03, 61.88it/s]scrapeEvent:  92%|█████████▏| 904/985 [00:17<00:00, 89.97it/s]scrapeEvent:  93%|█████████▎| 919/985 [00:19<00:01, 45.64it/s]scrapeEvent:  94%|█████████▍| 930/985 [00:19<00:01, 46.19it/s]scrapeEvent: 100%|██████████| 985/985 [00:19<00:00, 49.61it/s]
 |Event result report                                                               |
 | Domain                         | Event pages | Successful | Failed | Ratio |
 | ------------------------------ | ----------- | ---------- | ------ | ----- |
@@ -50,7 +50,7 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 | loveletters2027.eventbrite.de | 1           | -             | -      | -       | -       | -        | -      | -           | -     | -           | -     |
 | loveyourartist.com            | 48          | 0 / 1         | 0 / 1  | 4 / 4   | 9 / 9   | 4 / 4    | 4 / 4  | -           | -     | -           | -     |
 | luckypunch-comedyclub.de      | 1           | -             | -      | -       | -       | -        | -      | -           | -     | -           | -     |
-| milla-club.de                 | 200         | 0 / 1         | 0 / 1  | 0 / 1   | 0 / 2   | 0 / 1    | 0 / 1  | -           | -     | -           | -     |
+| milla-club.de                 | 200         | 0 / 1         | 0 / 1  | 1 / 1   | 0 / 2   | 0 / 1    | 0 / 1  | -           | -     | -           | -     |
 | muffatwerk.de                 | 326         | 0 / 0         | 0 / 0  | 0 / 0   | 0 / 0   | 0 / 0    | 0 / 0  | -           | -     | 0 / 0       | -     |
 | schoneberg.de                 | 1           | 0 / 1         | 0 / 1  | 1 / 1   | 2 / 2   | 1 / 1    | 0 / 1  | 0 / 6       | -     | -           | -     |
 | shop.copilot.events           | 1           | -             | -      | -       | -       | -        | -      | -           | -     | -           | -     |
@@ -59,7 +59,7 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 | tickettailor.com              | 1           | 0 / 0         | 0 / 0  | 1 / 1   | 1 / 1   | 1 / 1    | 0 / 1  | 0 / 4       | -     | -           | -     |
 | universe.com                  | 2           | 0 / 0         | 0 / 0  | 2 / 2   | 2 / 2   | 2 / 2    | 0 / 2  | 0 / 8       | -     | -           | -     |
 | yesticket.org                 | 21          | 0 / 0         | 0 / 0  | 1 / 1   | 2 / 2   | 1 / 1    | 1 / 1  | -           | 2 / 2 | -           | -     |
-| Total                         | 985         | 0 / 3         | 0 / 3  | 17 / 18 | 24 / 26 | 17 / 18  | 5 / 18 | 0 / 51      | 2 / 2 | 0 / 0       | 0 / 0 |
+| Total                         | 985         | 0 / 3         | 0 / 3  | 18 / 18 | 24 / 26 | 17 / 18  | 5 / 18 | 0 / 51      | 2 / 2 | 0 / 0       | 0 / 0 |
 |Failed event URLs and functions                                                   |
 | Event URL                                                                                                               | Failed functions                   |
 | ----------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
@@ -70,6 +70,7 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 | https://loveyourartist.com/events/lyhre-dead-concept-munchen-EJHLJRG?ref=db6xu2bx43gk                                   | date, event, location, type        |
 | https://loveyourartist.com/profiles/heppel-and-ettlich-BMBZJE/events/ansa-sauermann-keine-munchen-7LAAMY                | date, event, location, type        |
 | https://loveyourartist.com/profiles/heppel-and-ettlich-BMBZJE/events/paul-sies-ficken-heulen-munchen-32BMWG             | date, event, location, type        |
+| https://milla-club.de/hauszeit-5/                                                                                       | date                               |
 | https://shop.copilot.events/targetconcerts/events/53c754a0-ac55-43ed-895c-6ad275ef71fd                                  | EventPageScraper.__init__          |
 | https://tickets.gisbertzuknyphausen.de/produkte/254-tickets-gisbert-zu-knyphausen-heppel-ettlich-muenchen-am-14-12-2026 | EventPageScraper.__init__          |
 | https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f681acd1414618bcd086                                  | date, event, location              |
@@ -85,7 +86,7 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 | https://www.universe.com/events/yannick-de-la-peche-danke-mama-tickets-NV845W                                           | date, event, location              |
 | https://www.yesticket.org/events/en/dynamic-duos-munich-improv-duos/                                                    | _info, date, event, location, type |
 |                                                                                  |
-|MILLA rows suc=1 fail=0 attempts=1 skip_cap=0 skip_cd=10 prot_streak=0 quarantine=|
+|MILLA rows suc=1 fail=0 attempts=1 skip_cap=0 skip_cd=9 prot_streak=0 quarantine=0|
 |fail reasons: clubzwei (n=1)                                                      |
 |   1 100.0% No structured event date and title found                              |
 |failed links:                                                                     |
@@ -132,12 +133,12 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 |failed links:                                                                     |
 |https://www.universe.com/events/herz-uber-kopf-tourdates-2027-tickets-QGCFR1|
 |https://www.universe.com/events/yannick-de-la-peche-danke-mama-tickets-NV845W|
-addArtist:   0%|          | 0/953 [00:00<?, ?it/s]addArtist:  64%|██████▍   | 613/953 [00:02<00:01, 219.57it/s]addArtist: 100%|██████████| 953/953 [00:02<00:00, 341.00it/s]
-addTracksOfArtist:   0%|          | 0/953 [00:00<?, ?it/s]addTracksOfArtist:   1%|          | 11/953 [00:00<01:11, 13.13it/s]addTracksOfArtist:   2%|▏         | 16/953 [00:01<01:16, 12.25it/s]addTracksOfArtist:   5%|▌         | 51/953 [00:01<00:24, 37.36it/s]addTracksOfArtist:   7%|▋         | 70/953 [00:02<00:30, 28.68it/s]addTracksOfArtist:   8%|▊         | 80/953 [00:03<00:32, 26.58it/s]addTracksOfArtist:   9%|▉         | 85/953 [00:03<00:40, 21.65it/s]addTracksOfArtist:  13%|█▎        | 128/953 [00:04<00:25, 32.70it/s]addTracksOfArtist:  18%|█▊        | 171/953 [00:04<00:16, 47.37it/s]addTracksOfArtist:  19%|█▉        | 184/953 [00:05<00:17, 42.77it/s]addTracksOfArtist:  20%|██        | 193/953 [00:05<00:20, 36.85it/s]addTracksOfArtist:  22%|██▏       | 205/953 [00:06<00:28, 26.09it/s]addTracksOfArtist:  23%|██▎       | 223/953 [00:07<00:24, 29.35it/s]addTracksOfArtist:  26%|██▌       | 250/953 [00:07<00:19, 36.43it/s]addTracksOfArtist:  31%|███       | 291/953 [00:08<00:13, 50.45it/s]addTracksOfArtist:  31%|███       | 297/953 [00:08<00:16, 38.82it/s]addTracksOfArtist:  51%|█████▏    | 489/953 [00:09<00:03, 142.11it/s]addTracksOfArtist:  58%|█████▊    | 553/953 [00:09<00:02, 141.73it/s]addTracksOfArtist:  60%|█████▉    | 571/953 [00:10<00:03, 109.51it/s]addTracksOfArtist:  61%|██████    | 583/953 [00:10<00:04, 84.81it/s] addTracksOfArtist:  62%|██████▏   | 592/953 [00:11<00:05, 62.64it/s]addTracksOfArtist:  63%|██████▎   | 599/953 [00:11<00:07, 48.64it/s]addTracksOfArtist:  64%|██████▍   | 613/953 [00:13<00:13, 25.79it/s]addTracksOfArtist:  66%|██████▌   | 630/953 [00:13<00:11, 27.99it/s]addTracksOfArtist:  71%|███████   | 678/953 [00:14<00:06, 44.72it/s]addTracksOfArtist:  79%|███████▉  | 753/953 [00:14<00:02, 67.30it/s]addTracksOfArtist:  84%|████████▍ | 802/953 [00:15<00:01, 77.00it/s]addTracksOfArtist: 100%|██████████| 953/953 [00:15<00:00, 62.62it/s]
-addTrackListOfEvents:   0%|          | 0/953 [00:00<?, ?it/s]addTrackListOfEvents: 100%|██████████| 953/953 [00:00<00:00, 17329.36it/s]
+addArtist:   0%|          | 0/953 [00:00<?, ?it/s]addArtist: 100%|██████████| 953/953 [00:00<00:00, 155169.71it/s]
+addTracksOfArtist:   0%|          | 0/953 [00:00<?, ?it/s]addTracksOfArtist:   1%|          | 11/953 [00:00<00:57, 16.44it/s]addTracksOfArtist:   2%|▏         | 16/953 [00:01<01:08, 13.62it/s]addTracksOfArtist:   5%|▌         | 51/953 [00:01<00:29, 30.50it/s]addTracksOfArtist:   7%|▋         | 70/953 [00:03<00:37, 23.46it/s]addTracksOfArtist:   9%|▊         | 82/953 [00:03<00:36, 24.08it/s]addTracksOfArtist:   9%|▉         | 85/953 [00:03<00:43, 19.75it/s]addTracksOfArtist:  13%|█▎        | 128/953 [00:05<00:28, 28.72it/s]addTracksOfArtist:  18%|█▊        | 171/953 [00:05<00:18, 43.02it/s]addTracksOfArtist:  19%|█▉        | 184/953 [00:05<00:19, 39.14it/s]addTracksOfArtist:  20%|██        | 193/953 [00:06<00:22, 33.89it/s]addTracksOfArtist:  22%|██▏       | 205/953 [00:07<00:29, 25.35it/s]addTracksOfArtist:  23%|██▎       | 223/953 [00:07<00:26, 27.83it/s]addTracksOfArtist:  26%|██▋       | 252/953 [00:08<00:19, 36.04it/s]addTracksOfArtist:  31%|███       | 291/953 [00:08<00:13, 48.65it/s]addTracksOfArtist:  31%|███       | 297/953 [00:09<00:16, 39.38it/s]addTracksOfArtist:  51%|█████     | 488/953 [00:09<00:03, 135.70it/s]addTracksOfArtist:  58%|█████▊    | 554/953 [00:10<00:03, 126.51it/s]addTracksOfArtist:  60%|█████▉    | 570/953 [00:11<00:04, 94.16it/s] addTracksOfArtist:  61%|██████    | 580/953 [00:11<00:05, 69.51it/s]addTracksOfArtist:  62%|██████▏   | 588/953 [00:12<00:06, 54.81it/s]addTracksOfArtist:  63%|██████▎   | 596/953 [00:12<00:08, 43.76it/s]addTracksOfArtist:  66%|██████▌   | 629/953 [00:13<00:06, 46.88it/s]addTracksOfArtist:  71%|███████   | 678/953 [00:13<00:04, 62.55it/s]addTracksOfArtist:  79%|███████▉  | 753/953 [00:14<00:02, 89.34it/s]addTracksOfArtist:  84%|████████▍ | 802/953 [00:14<00:01, 93.43it/s]addTracksOfArtist: 100%|██████████| 953/953 [00:14<00:00, 64.92it/s]
+addTrackListOfEvents:   0%|          | 0/953 [00:00<?, ?it/s]addTrackListOfEvents: 100%|██████████| 953/953 [00:00<00:00, 17817.95it/s]
 
 
-|CREATE_Log                                                         261208-14_28_15|
+|CREATE_Log                                                         261208-19_05_15|
 |Work directory: /home/a163/Repositories/musikfrosch                               |
 |Running script: _main_.py                                                         |
 |Spotify token                                                 |nam:Musik|typ: user|
@@ -176,7 +177,7 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 | loveletters2027.eventbrite.de | 1           | -             | -      | -       | -       | -        | -      | -           | -     | -           | -     |
 | loveyourartist.com            | 48          | 0 / 1         | 0 / 1  | 4 / 4   | 9 / 9   | 4 / 4    | 4 / 4  | -           | -     | -           | -     |
 | luckypunch-comedyclub.de      | 1           | -             | -      | -       | -       | -        | -      | -           | -     | -           | -     |
-| milla-club.de                 | 200         | 0 / 1         | 0 / 1  | 0 / 1   | 0 / 2   | 0 / 1    | 0 / 1  | -           | -     | -           | -     |
+| milla-club.de                 | 200         | 0 / 1         | 0 / 1  | 1 / 1   | 0 / 2   | 0 / 1    | 0 / 1  | -           | -     | -           | -     |
 | muffatwerk.de                 | 326         | 0 / 0         | 0 / 0  | 0 / 0   | 0 / 0   | 0 / 0    | 0 / 0  | -           | -     | 0 / 0       | -     |
 | schoneberg.de                 | 1           | 0 / 1         | 0 / 1  | 1 / 1   | 2 / 2   | 1 / 1    | 0 / 1  | 0 / 6       | -     | -           | -     |
 | shop.copilot.events           | 1           | -             | -      | -       | -       | -        | -      | -           | -     | -           | -     |
@@ -185,7 +186,7 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 | tickettailor.com              | 1           | 0 / 0         | 0 / 0  | 1 / 1   | 1 / 1   | 1 / 1    | 0 / 1  | 0 / 4       | -     | -           | -     |
 | universe.com                  | 2           | 0 / 0         | 0 / 0  | 2 / 2   | 2 / 2   | 2 / 2    | 0 / 2  | 0 / 8       | -     | -           | -     |
 | yesticket.org                 | 21          | 0 / 0         | 0 / 0  | 1 / 1   | 2 / 2   | 1 / 1    | 1 / 1  | -           | 2 / 2 | -           | -     |
-| Total                         | 985         | 0 / 3         | 0 / 3  | 17 / 18 | 24 / 26 | 17 / 18  | 5 / 18 | 0 / 51      | 2 / 2 | 0 / 0       | 0 / 0 |
+| Total                         | 985         | 0 / 3         | 0 / 3  | 18 / 18 | 24 / 26 | 17 / 18  | 5 / 18 | 0 / 51      | 2 / 2 | 0 / 0       | 0 / 0 |
 |Failed event URLs and functions                                                   |
 | Event URL                                                                                                               | Failed functions                   |
 | ----------------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
@@ -196,6 +197,7 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 | https://loveyourartist.com/events/lyhre-dead-concept-munchen-EJHLJRG?ref=db6xu2bx43gk                                   | date, event, location, type        |
 | https://loveyourartist.com/profiles/heppel-and-ettlich-BMBZJE/events/ansa-sauermann-keine-munchen-7LAAMY                | date, event, location, type        |
 | https://loveyourartist.com/profiles/heppel-and-ettlich-BMBZJE/events/paul-sies-ficken-heulen-munchen-32BMWG             | date, event, location, type        |
+| https://milla-club.de/hauszeit-5/                                                                                       | date                               |
 | https://shop.copilot.events/targetconcerts/events/53c754a0-ac55-43ed-895c-6ad275ef71fd                                  | EventPageScraper.__init__          |
 | https://tickets.gisbertzuknyphausen.de/produkte/254-tickets-gisbert-zu-knyphausen-heppel-ettlich-muenchen-am-14-12-2026 | EventPageScraper.__init__          |
 | https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f681acd1414618bcd086                                  | date, event, location              |
@@ -211,7 +213,7 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 | https://www.universe.com/events/yannick-de-la-peche-danke-mama-tickets-NV845W                                           | date, event, location              |
 | https://www.yesticket.org/events/en/dynamic-duos-munich-improv-duos/                                                    | _info, date, event, location, type |
 |                                                                                  |
-|MILLA rows suc=1 fail=0 attempts=1 skip_cap=0 skip_cd=10 prot_streak=0 quarantine=|
+|MILLA rows suc=1 fail=0 attempts=1 skip_cap=0 skip_cd=9 prot_streak=0 quarantine=0|
 |fail reasons: clubzwei (n=1)                                                      |
 |   1 100.0% No structured event date and title found                              |
 |failed links:                                                                     |
@@ -259,33 +261,33 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 |https://www.universe.com/events/herz-uber-kopf-tourdates-2027-tickets-QGCFR1|
 |https://www.universe.com/events/yannick-de-la-peche-danke-mama-tickets-NV845W|
 |Feierwerk | MusikFrosch_MUC updated                 | rm:    0|add:    0|sta: DONE|
-|M<3 | MusikFrosch_MUC updated                       | rm:    0|add:    3|sta: DONE|
+|M<3 | MusikFrosch_MUC updated                       | rm:    0|add:    0|sta: DONE|
 |weekend | MusikFrosch_MUC updated                   | rm:    0|add:    0|sta: DONE|
 |last minute | MusikFrosch_MUC updated               | rm:    0|add:    0|sta: DONE|
 |early bird | MusikFrosch_MUC updated                | rm:    0|add:    0|sta: DONE|
-|MusikFrosch_MC_test updated                         | rm:    0|add:    3|sta: DONE|
-|MusikFrosch_MUC updated                             | rm:    0|add:    3|sta: DONE|
+|MusikFrosch_MC_test updated                         | rm:    0|add:    0|sta: DONE|
+|MusikFrosch_MUC updated                             | rm:    0|add:    0|sta: DONE|
 |finished                                                      |len:  953|sta: DONE|
 |Feierwerk | MusikFrosch_MUC updated                 | rm:    0|add:    0|sta: DONE|
-The MusikFrosch is saying that some legends will be hitting the feierwerk stage in the next 3 months. Don't miss out!  Last update:                                        2026/12/08, 14:29:04
-|M<3 | MusikFrosch_MUC updated                       | rm:    0|add:    3|sta: DONE|
-Who's rocking the stage next at Milla Club?  Last update:                                        2026/12/08, 14:29:10
+The MusikFrosch is saying that some legends will be hitting the feierwerk stage in the next 3 months. Don't miss out!  Last update:                                        2026/12/08, 19:06:04
+|M<3 | MusikFrosch_MUC updated                       | rm:    0|add:    0|sta: DONE|
+Who's rocking the stage next at Milla Club?  Last update:                                        2026/12/08, 19:06:10
 |weekend | MusikFrosch_MUC updated                   | rm:    0|add:    0|sta: DONE|
-Ready to make the weekend epic? Check out the live gigs in Munich.  Last update:                                        2026/12/08, 14:29:16
+Ready to make the weekend epic? Check out the live gigs in Munich.  Last update:                                        2026/12/08, 19:06:17
 |last minute | MusikFrosch_MUC updated               | rm:    0|add:    0|sta: DONE|
-Hunting for incredible music tonight? Dive into this collection of today’s and tomorrow’s live gigs in Munich.  Last update:                                        2026/12/08, 14:29:22
+Hunting for incredible music tonight? Dive into this collection of today’s and tomorrow’s live gigs in Munich.  Last update:                                        2026/12/08, 19:06:23
 |early bird | MusikFrosch_MUC updated                | rm:    0|add:    0|sta: DONE|
-Ensure you get your pre-sales for live acts in Munich! Here’s a collection of gigs happening two months from now.  Last update:                                        2026/12/08, 14:29:28
-|MusikFrosch_MC_test updated                         | rm:    0|add:    3|sta: DONE|
-test_palylist  Last update:                                        2026/12/08, 14:29:35
-|MusikFrosch_MUC updated                             | rm:    0|add:    3|sta: DONE|
-Get ready for the live gigs coming up in Munich throughout the month.  Last update:                                        2026/12/08, 14:29:41
+Ensure you get your pre-sales for live acts in Munich! Here’s a collection of gigs happening two months from now.  Last update:                                        2026/12/08, 19:06:29
+|MusikFrosch_MC_test updated                         | rm:    0|add:    0|sta: DONE|
+test_palylist  Last update:                                        2026/12/08, 19:06:35
+|MusikFrosch_MUC updated                             | rm:    0|add:    0|sta: DONE|
+Get ready for the live gigs coming up in Munich throughout the month.  Last update:                                        2026/12/08, 19:06:42
 |finished                                                      |len:  953|sta: DONE|
-/home/a163/Repositories/musikfrosch/LOG/261208-14_28_15_a163_log.txt
+/home/a163/Repositories/musikfrosch/LOG/261208-19_05_15_a163_log.txt
 Run completed successfully.
-2026-12-08 14:29:47+0100 Current time:      Tue  8 Dec 14:29:47 CET 2026
-2026-12-08 14:29:47+0100 Selected window:   provided wake-up timestamp
-2026-12-08 14:29:47+0100 Next wake-up time: Tue  8 Dec 18:54:00 CET 2026
+2026-12-08 19:06:48+0100 Current time:      Tue  8 Dec 19:06:48 CET 2026
+2026-12-08 19:06:48+0100 Selected window:   provided wake-up timestamp
+2026-12-08 19:06:48+0100 Next wake-up time: Tue  8 Dec 21:55:00 CET 2026
 rtcwake: assuming RTC uses UTC ...
-rtcwake: wakeup using /dev/rtc0 at Tue Dec  8 17:54:00 2026
-2026-12-08 14:29:47+0100 rtcwake completed successfully.
+rtcwake: wakeup using /dev/rtc0 at Tue Dec  8 20:55:00 2026
+2026-12-08 19:06:48+0100 rtcwake completed successfully.
