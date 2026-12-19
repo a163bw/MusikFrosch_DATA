@@ -1,7 +1,7 @@
 
 ===== MusikFrosch =====
-Run ID:             2026-12-18_22-06-15
-Current date/time:  Fri 18 Dec 22:06:15 CET 2026
+Run ID:             2026-12-19_11-31-11
+Current date/time:  Sat 19 Dec 11:31:11 CET 2026
 Host:               edge13-1
 User:               a163
 Project:            /home/a163/Repositories/musikfrosch
@@ -9,19 +9,19 @@ Data:               /home/a163/Repositories/MusikFrosch_DATA
 Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 
 ===== Running _main_.py =====
-|CREATE_Log                                                         261218-22_06_17|
+|CREATE_Log                                                         261219-11_31_13|
 |Work directory: /home/a163/Repositories/musikfrosch                               |
 |Running script: _main_.py                                                         |
 |Spotify token                                                 |nam:Musik|typ: user|
-scrapeSide:   0%|          | 0/7 [00:00<?, ?it/s]scrapeSide:  14%|█▍        | 1/7 [00:00<00:05,  1.20it/s]scrapeSide:  29%|██▊       | 2/7 [00:01<00:03,  1.34it/s]scrapeSide:  43%|████▎     | 3/7 [00:05<00:09,  2.45s/it]scrapeSide:  57%|█████▋    | 4/7 [00:07<00:06,  2.07s/it]scrapeSide:  71%|███████▏  | 5/7 [00:08<00:03,  1.86s/it]scrapeSide:  86%|████████▌ | 6/7 [00:11<00:02,  2.04s/it]scrapeSide: 100%|██████████| 7/7 [00:12<00:00,  1.75s/it]scrapeSide: 100%|██████████| 7/7 [00:12<00:00,  1.79s/it]
-scrapeEvent:   0%|          | 0/1012 [00:00<?, ?it/s]scrapeEvent:   4%|▍         | 43/1012 [00:00<00:09, 99.72it/s]scrapeEvent:  11%|█         | 113/1012 [00:00<00:06, 145.32it/s]scrapeEvent:  28%|██▊       | 285/1012 [00:01<00:02, 274.93it/s]scrapeEvent:  31%|███       | 313/1012 [00:01<00:03, 195.37it/s]scrapeEvent:  35%|███▍      | 351/1012 [00:02<00:05, 121.42it/s]scrapeEvent:  39%|███▉      | 394/1012 [00:02<00:04, 136.48it/s]scrapeEvent:  43%|████▎     | 440/1012 [00:03<00:07, 78.42it/s] scrapeEvent:  49%|████▉     | 498/1012 [00:04<00:06, 79.83it/s]scrapeEvent:  50%|█████     | 510/1012 [00:05<00:08, 60.87it/s]scrapeEvent:  59%|█████▊    | 593/1012 [00:06<00:06, 69.18it/s]scrapeEvent:  59%|█████▉    | 602/1012 [00:06<00:07, 54.50it/s]scrapeEvent:  62%|██████▏   | 626/1012 [00:07<00:08, 45.21it/s]scrapeEvent:  62%|██████▏   | 632/1012 [00:08<00:10, 36.67it/s]scrapeEvent:  71%|███████   | 719/1012 [00:08<00:04, 71.06it/s]scrapeEvent:  75%|███████▌  | 759/1012 [00:08<00:02, 86.41it/s]scrapeEvent:  82%|████████▏ | 828/1012 [00:09<00:01, 93.42it/s]scrapeEvent:  91%|█████████ | 917/1012 [00:10<00:00, 110.01it/s]scrapeEvent:  93%|█████████▎| 946/1012 [00:10<00:00, 102.10it/s]scrapeEvent:  95%|█████████▍| 960/1012 [00:10<00:00, 97.36it/s] scrapeEvent: 100%|██████████| 1012/1012 [00:10<00:00, 94.17it/s]
+scrapeSide:   0%|          | 0/7 [00:00<?, ?it/s]scrapeSide:  14%|█▍        | 1/7 [00:00<00:05,  1.09it/s]scrapeSide:  29%|██▊       | 2/7 [00:01<00:03,  1.28it/s]scrapeSide:  43%|████▎     | 3/7 [00:06<00:10,  2.51s/it]scrapeSide:  57%|█████▋    | 4/7 [00:08<00:07,  2.44s/it]scrapeSide:  71%|███████▏  | 5/7 [00:09<00:03,  1.96s/it]scrapeSide:  86%|████████▌ | 6/7 [00:11<00:02,  2.06s/it]scrapeSide: 100%|██████████| 7/7 [00:12<00:00,  1.75s/it]scrapeSide: 100%|██████████| 7/7 [00:12<00:00,  1.85s/it]
+scrapeEvent:   0%|          | 0/1014 [00:00<?, ?it/s]scrapeEvent:   1%|▏         | 14/1014 [00:00<00:29, 33.65it/s]scrapeEvent:   7%|▋         | 73/1014 [00:01<00:12, 76.35it/s]scrapeEvent:  11%|█         | 110/1014 [00:01<00:08, 102.18it/s]scrapeEvent:  13%|█▎        | 129/1014 [00:02<00:16, 54.51it/s] scrapeEvent:  21%|██        | 211/1014 [00:02<00:08, 99.33it/s]scrapeEvent:  24%|██▎       | 239/1014 [00:03<00:09, 78.16it/s]scrapeEvent:  25%|██▍       | 252/1014 [00:03<00:15, 50.48it/s]scrapeEvent:  35%|███▌      | 355/1014 [00:05<00:10, 64.50it/s]scrapeEvent:  36%|███▋      | 370/1014 [00:05<00:11, 54.51it/s]scrapeEvent:  48%|████▊     | 483/1014 [00:06<00:06, 86.52it/s]scrapeEvent:  49%|████▊     | 493/1014 [00:07<00:09, 54.69it/s]scrapeEvent:  49%|████▉     | 500/1014 [00:08<00:10, 48.98it/s]scrapeEvent:  72%|███████▏  | 733/1014 [00:08<00:01, 152.38it/s]scrapeEvent:  76%|███████▋  | 775/1014 [00:08<00:01, 159.05it/s]scrapeEvent:  79%|███████▊  | 796/1014 [00:09<00:01, 110.43it/s]scrapeEvent:  82%|████████▏ | 830/1014 [00:09<00:01, 92.33it/s] scrapeEvent:  85%|████████▌ | 866/1014 [00:10<00:01, 82.79it/s]scrapeEvent:  87%|████████▋ | 885/1014 [00:10<00:01, 84.28it/s]scrapeEvent:  96%|█████████▋| 977/1014 [00:11<00:00, 123.58it/s]scrapeEvent:  98%|█████████▊| 992/1014 [00:11<00:00, 100.37it/s]scrapeEvent: 100%|██████████| 1014/1014 [00:11<00:00, 87.67it/s]
 |Event result report                                                               |
 | Domain                        | Event pages | Successful | Failed | Ratio |
 | ----------------------------- | ----------- | ---------- | ------ | ----- |
 | clubzwei.reservix.de          | 1           | 0          | 1      | 0.00  |
 | eventim-light.com             | 6           | 0          | 6      | 0.00  |
 | eventim.de                    | 1           | 0          | 1      | 0.00  |
-| feierwerk.de                  | 130         | 127        | 3      | 0.98  |
+| feierwerk.de                  | 132         | 128        | 4      | 0.97  |
 | heppel-ettlich.de             | 7           | 6          | 1      | 0.86  |
 | import-export.cc              | 135         | 135        | 0      | 1.00  |
 | loveletters2027.eventbrite.de | 1           | 0          | 1      | 0.00  |
@@ -35,14 +35,14 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 | tickets.fabirommel.com        | 2           | 2          | 0      | 1.00  |
 | universe.com                  | 2           | 0          | 2      | 0.00  |
 | yesticket.org                 | 22          | 22         | 0      | 1.00  |
-| Total                         | 1012        | 991        | 21     | 0.98  |
+| Total                         | 1014        | 992        | 22     | 0.98  |
 |EventPageScraper function report (failed / calls)                                 |
 | Domain                        | Event pages | _artist_items | artist | date    | event   | location | type   | _event_data | _info | _info_lines | _root |
 | ----------------------------- | ----------- | ------------- | ------ | ------- | ------- | -------- | ------ | ----------- | ----- | ----------- | ----- |
 | clubzwei.reservix.de          | 1           | 0 / 0         | 0 / 0  | 1 / 1   | 1 / 1   | 1 / 1    | 0 / 1  | 0 / 4       | -     | -           | -     |
 | eventim.de                    | 1           | 0 / 0         | 0 / 0  | 0 / 0   | 0 / 0   | 0 / 0    | 0 / 0  | 0 / 0       | -     | -           | -     |
 | eventim-light.com             | 6           | 0 / 0         | 0 / 0  | 6 / 6   | 6 / 6   | 6 / 6    | 0 / 6  | 0 / 24      | -     | -           | -     |
-| feierwerk.de                  | 130         | 0 / 3         | 1 / 3  | 3 / 3   | 0 / 3   | 0 / 3    | 0 / 3  | -           | -     | -           | -     |
+| feierwerk.de                  | 132         | 0 / 5         | 1 / 5  | 4 / 5   | 2 / 5   | 0 / 5    | 0 / 5  | -           | -     | -           | -     |
 | heppel-ettlich.de             | 7           | 0 / 0         | 0 / 0  | 1 / 1   | 1 / 1   | 1 / 1    | 0 / 1  | 0 / 5       | -     | -           | -     |
 | import-export.cc              | 135         | 0 / 0         | 0 / 0  | 0 / 0   | 0 / 0   | 0 / 0    | 0 / 0  | -           | 0 / 0 | -           | 0 / 0 |
 | loveletters2027.eventbrite.de | 1           | -             | -      | -       | -       | -        | -      | -           | -     | -           | -     |
@@ -56,29 +56,32 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 | tickets.fabirommel.com        | 2           | -             | -      | -       | -       | -        | -      | -           | -     | -           | -     |
 | universe.com                  | 2           | 0 / 0         | 0 / 0  | 2 / 2   | 2 / 2   | 2 / 2    | 0 / 2  | 0 / 8       | -     | -           | -     |
 | yesticket.org                 | 22          | 0 / 0         | 0 / 0  | 0 / 0   | 0 / 0   | 0 / 0    | 0 / 0  | -           | 0 / 0 | -           | -     |
-| Total                         | 1012        | 0 / 6         | 1 / 6  | 16 / 16 | 15 / 20 | 12 / 16  | 1 / 16 | 0 / 47      | 0 / 0 | 0 / 0       | 0 / 0 |
+| Total                         | 1014        | 0 / 8         | 1 / 8  | 17 / 18 | 17 / 22 | 12 / 18  | 1 / 18 | 0 / 47      | 0 / 0 | 0 / 0       | 0 / 0 |
 |Failed event URLs and functions                                                   |
-| Event URL                                                                              | Failed functions            |
-| -------------------------------------------------------------------------------------- | --------------------------- |
-| https://clubzwei.reservix.de/p/reservix/group/550628                                   | date, event, location       |
-| https://heppel-ettlich.de/wp-content/themes/Heppel%20Theme/openstage.php               | date, event, location       |
-| https://loveletters2027.eventbrite.de/                                                 | EventPageScraper.__init__   |
-| https://loveyourartist.com/de/events/ben-camden-16-uhr-munchen-E5NX087                 | date, event, location, type |
-| https://milla-club.de/hauszeit-5/                                                      | date                        |
-| https://shop.copilot.events/targetconcerts/events/53c754a0-ac55-43ed-895c-6ad275ef71fd | EventPageScraper.__init__   |
-| https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f681acd1414618bcd086 | date, event, location       |
-| https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f681acd1414618bcd08b | date, event, location       |
-| https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f681acd1414618bcd090 | date, event, location       |
-| https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f681acd1414618bcd095 | date, event, location       |
-| https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f726acd1414618bcd0f7 | date, event, location       |
-| https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f726acd1414618bcd0fe | date, event, location       |
-| https://www.feierwerk.de/konzert-kulturprogramm/detail/24-01-2027_1verse               | date                        |
-| https://www.feierwerk.de/konzert-kulturprogramm/detail/25-01-2027_cheers-ausgabe-42-0  | artist, date                |
-| https://www.feierwerk.de/konzert-kulturprogramm/detail/27-01-2027_rory                 | date                        |
-| https://www.luckypunch-comedyclub.de/#shows                                            | EventPageScraper.__init__   |
-| https://www.schoneberg.de/veranstaltung/anna-erhard-24-03-27-muenchen-heppel-ettlich/  | date, event, location       |
-| https://www.universe.com/events/herz-uber-kopf-tourdates-2027-tickets-QGCFR1           | date, event, location       |
-| https://www.universe.com/events/yannick-de-la-peche-danke-mama-tickets-NV845W          | date, event, location       |
+| Event URL                                                                                                                      | Failed functions            |
+| ------------------------------------------------------------------------------------------------------------------------------ | --------------------------- |
+| https://clubzwei.reservix.de/p/reservix/group/550628                                                                           | date, event, location       |
+| https://heppel-ettlich.de/wp-content/themes/Heppel%20Theme/openstage.php                                                       | date, event, location       |
+| https://loveletters2027.eventbrite.de/                                                                                         | EventPageScraper.__init__   |
+| https://loveyourartist.com/de/events/ben-camden-16-uhr-munchen-E5NX087                                                         | date, event, location, type |
+| https://milla-club.de/hauszeit-5/                                                                                              | date                        |
+| https://shop.copilot.events/targetconcerts/events/53c754a0-ac55-43ed-895c-6ad275ef71fd                                         | EventPageScraper.__init__   |
+| https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f681acd1414618bcd086                                         | date, event, location       |
+| https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f681acd1414618bcd08b                                         | date, event, location       |
+| https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f681acd1414618bcd090                                         | date, event, location       |
+| https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f681acd1414618bcd095                                         | date, event, location       |
+| https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f726acd1414618bcd0f7                                         | date, event, location       |
+| https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f726acd1414618bcd0fe                                         | date, event, location       |
+| https://www.feierwerk.de/konzert-kulturprogramm/detail/24-01-2027_1verse                                                       | date                        |
+| https://www.feierwerk.de/konzert-kulturprogramm/detail/25-01-2027_cheers-ausgabe-42-0                                          | artist, date                |
+| https://www.feierwerk.de/konzert-kulturprogramm/detail/27-01-2027_rory                                                         | date                        |
+| https://www.feierwerk.de/konzert-kulturprogramm/detail/29-01-2027_deep-down-and-dirty                                          | date, event                 |
+| https://www.feierwerk.de/konzert-kulturprogramm/detail/30-01-2027_running-for-the-best-kazy-pebblez-bouldercage-last-door-righ | event                       |
+| t                                                                                                                              |                             |
+| https://www.luckypunch-comedyclub.de/#shows                                                                                    | EventPageScraper.__init__   |
+| https://www.schoneberg.de/veranstaltung/anna-erhard-24-03-27-muenchen-heppel-ettlich/                                          | date, event, location       |
+| https://www.universe.com/events/herz-uber-kopf-tourdates-2027-tickets-QGCFR1                                                   | date, event, location       |
+| https://www.universe.com/events/yannick-de-la-peche-danke-mama-tickets-NV845W                                                  | date, event, location       |
 |                                                                                  |
 |MILLA rows suc=1 fail=0 attempts=1 skip_cap=0 skip_cd=1 prot_streak=0 quarantine=0|
 |fail reasons: clubzwei (n=1)                                                      |
@@ -119,12 +122,12 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 |failed links:                                                                     |
 |https://www.universe.com/events/herz-uber-kopf-tourdates-2027-tickets-QGCFR1|
 |https://www.universe.com/events/yannick-de-la-peche-danke-mama-tickets-NV845W|
-addArtist:   0%|          | 0/991 [00:00<?, ?it/s]addArtist: 100%|██████████| 991/991 [00:00<00:00, 149274.74it/s]
-addTracksOfArtist:   0%|          | 0/991 [00:00<?, ?it/s]addTracksOfArtist:   1%|          | 11/991 [00:00<00:55, 17.59it/s]addTracksOfArtist:   2%|▏         | 16/991 [00:01<01:08, 14.13it/s]addTracksOfArtist:   5%|▌         | 51/991 [00:01<00:23, 39.24it/s]addTracksOfArtist:   7%|▋         | 70/991 [00:02<00:31, 29.08it/s]addTracksOfArtist:   8%|▊         | 80/991 [00:02<00:33, 27.09it/s]addTracksOfArtist:   9%|▊         | 85/991 [00:03<00:40, 22.46it/s]addTracksOfArtist:  13%|█▎        | 127/991 [00:04<00:26, 32.68it/s]addTracksOfArtist:  17%|█▋        | 171/991 [00:04<00:17, 47.69it/s]addTracksOfArtist:  18%|█▊        | 183/991 [00:05<00:19, 41.48it/s]addTracksOfArtist:  19%|█▉        | 192/991 [00:05<00:22, 35.59it/s]addTracksOfArtist:  21%|██        | 205/991 [00:06<00:30, 26.02it/s]addTracksOfArtist:  22%|██▏       | 222/991 [00:07<00:26, 28.64it/s]addTracksOfArtist:  26%|██▌       | 255/991 [00:07<00:18, 39.69it/s]addTracksOfArtist:  29%|██▉       | 291/991 [00:08<00:13, 50.10it/s]addTracksOfArtist:  30%|██▉       | 297/991 [00:08<00:17, 38.85it/s]addTracksOfArtist:  49%|████▉     | 488/991 [00:09<00:03, 143.20it/s]addTracksOfArtist:  56%|█████▌    | 553/991 [00:09<00:03, 124.01it/s]addTracksOfArtist:  58%|█████▊    | 571/991 [00:10<00:04, 102.03it/s]addTracksOfArtist:  59%|█████▊    | 582/991 [00:10<00:05, 80.83it/s] addTracksOfArtist:  60%|█████▉    | 591/991 [00:11<00:06, 63.62it/s]addTracksOfArtist:  60%|██████    | 598/991 [00:11<00:07, 49.76it/s]addTracksOfArtist:  64%|██████▍   | 638/991 [00:12<00:05, 60.80it/s]addTracksOfArtist:  69%|██████▉   | 685/991 [00:12<00:05, 56.45it/s]addTracksOfArtist:  70%|██████▉   | 692/991 [00:13<00:06, 46.44it/s]addTracksOfArtist:  78%|███████▊  | 771/991 [00:13<00:02, 78.42it/s]addTracksOfArtist:  83%|████████▎ | 824/991 [00:14<00:01, 87.03it/s]addTracksOfArtist: 100%|██████████| 991/991 [00:14<00:00, 68.95it/s]
-addTrackListOfEvents:   0%|          | 0/991 [00:00<?, ?it/s]addTrackListOfEvents: 100%|██████████| 991/991 [00:00<00:00, 18271.05it/s]
+addArtist:   0%|          | 0/992 [00:00<?, ?it/s]addArtist:  69%|██████▉   | 684/992 [00:02<00:01, 235.25it/s]addArtist: 100%|██████████| 992/992 [00:02<00:00, 340.85it/s]
+addTracksOfArtist:   0%|          | 0/992 [00:00<?, ?it/s]addTracksOfArtist:   1%|          | 11/992 [00:00<01:14, 13.22it/s]addTracksOfArtist:   2%|▏         | 16/992 [00:01<01:20, 12.11it/s]addTracksOfArtist:   5%|▌         | 50/992 [00:01<00:25, 36.36it/s]addTracksOfArtist:   7%|▋         | 71/992 [00:02<00:31, 29.37it/s]addTracksOfArtist:   8%|▊         | 81/992 [00:03<00:33, 27.03it/s]addTracksOfArtist:   9%|▊         | 85/992 [00:03<00:41, 22.03it/s]addTracksOfArtist:  13%|█▎        | 127/992 [00:04<00:29, 29.36it/s]addTracksOfArtist:  17%|█▋        | 173/992 [00:05<00:19, 41.90it/s]addTracksOfArtist:  19%|█▊        | 184/992 [00:05<00:21, 38.00it/s]addTracksOfArtist:  19%|█▉        | 193/992 [00:06<00:23, 33.63it/s]addTracksOfArtist:  21%|██        | 205/992 [00:07<00:31, 24.73it/s]addTracksOfArtist:  22%|██▏       | 222/992 [00:07<00:27, 27.51it/s]addTracksOfArtist:  26%|██▌       | 254/992 [00:08<00:19, 37.88it/s]addTracksOfArtist:  29%|██▉       | 291/992 [00:08<00:14, 49.10it/s]addTracksOfArtist:  30%|██▉       | 297/992 [00:09<00:18, 37.88it/s]addTracksOfArtist:  49%|████▉     | 488/992 [00:09<00:04, 125.91it/s]addTracksOfArtist:  56%|█████▌    | 554/992 [00:10<00:03, 127.91it/s]addTracksOfArtist:  57%|█████▋    | 568/992 [00:10<00:04, 103.05it/s]addTracksOfArtist:  58%|█████▊    | 578/992 [00:11<00:05, 80.97it/s] addTracksOfArtist:  59%|█████▉    | 586/992 [00:11<00:06, 63.24it/s]addTracksOfArtist:  60%|██████    | 596/992 [00:12<00:07, 50.79it/s]addTracksOfArtist:  64%|██████▍   | 639/992 [00:12<00:05, 62.50it/s]addTracksOfArtist:  69%|██████▉   | 684/992 [00:14<00:08, 35.37it/s]addTracksOfArtist:  69%|██████▉   | 689/992 [00:15<00:11, 26.78it/s]addTracksOfArtist:  70%|██████▉   | 693/992 [00:16<00:12, 23.75it/s]addTracksOfArtist:  78%|███████▊  | 772/992 [00:16<00:04, 52.48it/s]addTracksOfArtist:  83%|████████▎ | 825/992 [00:16<00:02, 66.35it/s]addTracksOfArtist: 100%|██████████| 992/992 [00:16<00:00, 58.48it/s]
+addTrackListOfEvents:   0%|          | 0/992 [00:00<?, ?it/s]addTrackListOfEvents: 100%|██████████| 992/992 [00:00<00:00, 17722.44it/s]
 
 
-|CREATE_Log                                                         261218-22_06_17|
+|CREATE_Log                                                         261219-11_31_13|
 |Work directory: /home/a163/Repositories/musikfrosch                               |
 |Running script: _main_.py                                                         |
 |Spotify token                                                 |nam:Musik|typ: user|
@@ -134,7 +137,7 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 | clubzwei.reservix.de          | 1           | 0          | 1      | 0.00  |
 | eventim-light.com             | 6           | 0          | 6      | 0.00  |
 | eventim.de                    | 1           | 0          | 1      | 0.00  |
-| feierwerk.de                  | 130         | 127        | 3      | 0.98  |
+| feierwerk.de                  | 132         | 128        | 4      | 0.97  |
 | heppel-ettlich.de             | 7           | 6          | 1      | 0.86  |
 | import-export.cc              | 135         | 135        | 0      | 1.00  |
 | loveletters2027.eventbrite.de | 1           | 0          | 1      | 0.00  |
@@ -148,14 +151,14 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 | tickets.fabirommel.com        | 2           | 2          | 0      | 1.00  |
 | universe.com                  | 2           | 0          | 2      | 0.00  |
 | yesticket.org                 | 22          | 22         | 0      | 1.00  |
-| Total                         | 1012        | 991        | 21     | 0.98  |
+| Total                         | 1014        | 992        | 22     | 0.98  |
 |EventPageScraper function report (failed / calls)                                 |
 | Domain                        | Event pages | _artist_items | artist | date    | event   | location | type   | _event_data | _info | _info_lines | _root |
 | ----------------------------- | ----------- | ------------- | ------ | ------- | ------- | -------- | ------ | ----------- | ----- | ----------- | ----- |
 | clubzwei.reservix.de          | 1           | 0 / 0         | 0 / 0  | 1 / 1   | 1 / 1   | 1 / 1    | 0 / 1  | 0 / 4       | -     | -           | -     |
 | eventim.de                    | 1           | 0 / 0         | 0 / 0  | 0 / 0   | 0 / 0   | 0 / 0    | 0 / 0  | 0 / 0       | -     | -           | -     |
 | eventim-light.com             | 6           | 0 / 0         | 0 / 0  | 6 / 6   | 6 / 6   | 6 / 6    | 0 / 6  | 0 / 24      | -     | -           | -     |
-| feierwerk.de                  | 130         | 0 / 3         | 1 / 3  | 3 / 3   | 0 / 3   | 0 / 3    | 0 / 3  | -           | -     | -           | -     |
+| feierwerk.de                  | 132         | 0 / 5         | 1 / 5  | 4 / 5   | 2 / 5   | 0 / 5    | 0 / 5  | -           | -     | -           | -     |
 | heppel-ettlich.de             | 7           | 0 / 0         | 0 / 0  | 1 / 1   | 1 / 1   | 1 / 1    | 0 / 1  | 0 / 5       | -     | -           | -     |
 | import-export.cc              | 135         | 0 / 0         | 0 / 0  | 0 / 0   | 0 / 0   | 0 / 0    | 0 / 0  | -           | 0 / 0 | -           | 0 / 0 |
 | loveletters2027.eventbrite.de | 1           | -             | -      | -       | -       | -        | -      | -           | -     | -           | -     |
@@ -169,29 +172,32 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 | tickets.fabirommel.com        | 2           | -             | -      | -       | -       | -        | -      | -           | -     | -           | -     |
 | universe.com                  | 2           | 0 / 0         | 0 / 0  | 2 / 2   | 2 / 2   | 2 / 2    | 0 / 2  | 0 / 8       | -     | -           | -     |
 | yesticket.org                 | 22          | 0 / 0         | 0 / 0  | 0 / 0   | 0 / 0   | 0 / 0    | 0 / 0  | -           | 0 / 0 | -           | -     |
-| Total                         | 1012        | 0 / 6         | 1 / 6  | 16 / 16 | 15 / 20 | 12 / 16  | 1 / 16 | 0 / 47      | 0 / 0 | 0 / 0       | 0 / 0 |
+| Total                         | 1014        | 0 / 8         | 1 / 8  | 17 / 18 | 17 / 22 | 12 / 18  | 1 / 18 | 0 / 47      | 0 / 0 | 0 / 0       | 0 / 0 |
 |Failed event URLs and functions                                                   |
-| Event URL                                                                              | Failed functions            |
-| -------------------------------------------------------------------------------------- | --------------------------- |
-| https://clubzwei.reservix.de/p/reservix/group/550628                                   | date, event, location       |
-| https://heppel-ettlich.de/wp-content/themes/Heppel%20Theme/openstage.php               | date, event, location       |
-| https://loveletters2027.eventbrite.de/                                                 | EventPageScraper.__init__   |
-| https://loveyourartist.com/de/events/ben-camden-16-uhr-munchen-E5NX087                 | date, event, location, type |
-| https://milla-club.de/hauszeit-5/                                                      | date                        |
-| https://shop.copilot.events/targetconcerts/events/53c754a0-ac55-43ed-895c-6ad275ef71fd | EventPageScraper.__init__   |
-| https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f681acd1414618bcd086 | date, event, location       |
-| https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f681acd1414618bcd08b | date, event, location       |
-| https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f681acd1414618bcd090 | date, event, location       |
-| https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f681acd1414618bcd095 | date, event, location       |
-| https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f726acd1414618bcd0f7 | date, event, location       |
-| https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f726acd1414618bcd0fe | date, event, location       |
-| https://www.feierwerk.de/konzert-kulturprogramm/detail/24-01-2027_1verse               | date                        |
-| https://www.feierwerk.de/konzert-kulturprogramm/detail/25-01-2027_cheers-ausgabe-42-0  | artist, date                |
-| https://www.feierwerk.de/konzert-kulturprogramm/detail/27-01-2027_rory                 | date                        |
-| https://www.luckypunch-comedyclub.de/#shows                                            | EventPageScraper.__init__   |
-| https://www.schoneberg.de/veranstaltung/anna-erhard-24-03-27-muenchen-heppel-ettlich/  | date, event, location       |
-| https://www.universe.com/events/herz-uber-kopf-tourdates-2027-tickets-QGCFR1           | date, event, location       |
-| https://www.universe.com/events/yannick-de-la-peche-danke-mama-tickets-NV845W          | date, event, location       |
+| Event URL                                                                                                                      | Failed functions            |
+| ------------------------------------------------------------------------------------------------------------------------------ | --------------------------- |
+| https://clubzwei.reservix.de/p/reservix/group/550628                                                                           | date, event, location       |
+| https://heppel-ettlich.de/wp-content/themes/Heppel%20Theme/openstage.php                                                       | date, event, location       |
+| https://loveletters2027.eventbrite.de/                                                                                         | EventPageScraper.__init__   |
+| https://loveyourartist.com/de/events/ben-camden-16-uhr-munchen-E5NX087                                                         | date, event, location, type |
+| https://milla-club.de/hauszeit-5/                                                                                              | date                        |
+| https://shop.copilot.events/targetconcerts/events/53c754a0-ac55-43ed-895c-6ad275ef71fd                                         | EventPageScraper.__init__   |
+| https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f681acd1414618bcd086                                         | date, event, location       |
+| https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f681acd1414618bcd08b                                         | date, event, location       |
+| https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f681acd1414618bcd090                                         | date, event, location       |
+| https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f681acd1414618bcd095                                         | date, event, location       |
+| https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f726acd1414618bcd0f7                                         | date, event, location       |
+| https://www.eventim-light.com/de/a/64bcd4cb18723c0dbb36fbf3/e/6a69f726acd1414618bcd0fe                                         | date, event, location       |
+| https://www.feierwerk.de/konzert-kulturprogramm/detail/24-01-2027_1verse                                                       | date                        |
+| https://www.feierwerk.de/konzert-kulturprogramm/detail/25-01-2027_cheers-ausgabe-42-0                                          | artist, date                |
+| https://www.feierwerk.de/konzert-kulturprogramm/detail/27-01-2027_rory                                                         | date                        |
+| https://www.feierwerk.de/konzert-kulturprogramm/detail/29-01-2027_deep-down-and-dirty                                          | date, event                 |
+| https://www.feierwerk.de/konzert-kulturprogramm/detail/30-01-2027_running-for-the-best-kazy-pebblez-bouldercage-last-door-righ | event                       |
+| t                                                                                                                              |                             |
+| https://www.luckypunch-comedyclub.de/#shows                                                                                    | EventPageScraper.__init__   |
+| https://www.schoneberg.de/veranstaltung/anna-erhard-24-03-27-muenchen-heppel-ettlich/                                          | date, event, location       |
+| https://www.universe.com/events/herz-uber-kopf-tourdates-2027-tickets-QGCFR1                                                   | date, event, location       |
+| https://www.universe.com/events/yannick-de-la-peche-danke-mama-tickets-NV845W                                                  | date, event, location       |
 |                                                                                  |
 |MILLA rows suc=1 fail=0 attempts=1 skip_cap=0 skip_cd=1 prot_streak=0 quarantine=0|
 |fail reasons: clubzwei (n=1)                                                      |
@@ -232,31 +238,31 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 |failed links:                                                                     |
 |https://www.universe.com/events/herz-uber-kopf-tourdates-2027-tickets-QGCFR1|
 |https://www.universe.com/events/yannick-de-la-peche-danke-mama-tickets-NV845W|
-|Feierwerk | MusikFrosch_MUC updated                 | rm:    0|add:    0|sta: DONE|
-|M<3 | MusikFrosch_MUC updated                       | rm:    0|add:    0|sta: DONE|
-|last minute | MusikFrosch_MUC updated               | rm:    0|add:    0|sta: DONE|
-|early bird | MusikFrosch_MUC updated                | rm:    0|add:    0|sta: DONE|
-|MusikFrosch_MC_test updated                         | rm:    0|add:    0|sta: DONE|
-|MusikFrosch_MUC updated                             | rm:    0|add:    0|sta: DONE|
-|finished                                                      |len:  991|sta: DONE|
-|Feierwerk | MusikFrosch_MUC updated                 | rm:    0|add:    0|sta: DONE|
-The MusikFrosch is saying that some legends will be hitting the feierwerk stage in the next 3 months. Don't miss out!  Last update:                                        2026/12/18, 22:06:57
-|M<3 | MusikFrosch_MUC updated                       | rm:    0|add:    0|sta: DONE|
-Who's rocking the stage next at Milla Club?  Last update:                                        2026/12/18, 22:07:03
-|last minute | MusikFrosch_MUC updated               | rm:    0|add:    0|sta: DONE|
-Hunting for incredible music tonight? Dive into this collection of today’s and tomorrow’s live gigs in Munich.  Last update:                                        2026/12/18, 22:07:09
-|early bird | MusikFrosch_MUC updated                | rm:    0|add:    0|sta: DONE|
-Ensure you get your pre-sales for live acts in Munich! Here’s a collection of gigs happening two months from now.  Last update:                                        2026/12/18, 22:07:15
-|MusikFrosch_MC_test updated                         | rm:    0|add:    0|sta: DONE|
-test_palylist  Last update:                                        2026/12/18, 22:07:21
-|MusikFrosch_MUC updated                             | rm:    0|add:    0|sta: DONE|
-Get ready for the live gigs coming up in Munich throughout the month.  Last update:                                        2026/12/18, 22:07:26
-|finished                                                      |len:  991|sta: DONE|
-/home/a163/Repositories/musikfrosch/LOG/261218-22_06_17_a163_log.txt
+|Feierwerk | MusikFrosch_MUC updated                 | rm:    3|add:    3|sta: DONE|
+|M<3 | MusikFrosch_MUC updated                       | rm:    3|add:    0|sta: DONE|
+|last minute | MusikFrosch_MUC updated               | rm:   91|add:  128|sta: DONE|
+|early bird | MusikFrosch_MUC updated                | rm:    8|add:    5|sta: DONE|
+|MusikFrosch_MC_test updated                         | rm:   14|add:    5|sta: DONE|
+|MusikFrosch_MUC updated                             | rm:   14|add:    5|sta: DONE|
+|finished                                                      |len:  992|sta: DONE|
+|Feierwerk | MusikFrosch_MUC updated                 | rm:    3|add:    3|sta: DONE|
+The MusikFrosch is saying that some legends will be hitting the feierwerk stage in the next 3 months. Don't miss out!  Last update:                                        2026/12/19, 11:32:01
+|M<3 | MusikFrosch_MUC updated                       | rm:    3|add:    0|sta: DONE|
+Who's rocking the stage next at Milla Club?  Last update:                                        2026/12/19, 11:32:07
+|last minute | MusikFrosch_MUC updated               | rm:   91|add:  128|sta: DONE|
+Hunting for incredible music tonight? Dive into this collection of today’s and tomorrow’s live gigs in Munich.  Last update:                                        2026/12/19, 11:32:13
+|early bird | MusikFrosch_MUC updated                | rm:    8|add:    5|sta: DONE|
+Ensure you get your pre-sales for live acts in Munich! Here’s a collection of gigs happening two months from now.  Last update:                                        2026/12/19, 11:32:20
+|MusikFrosch_MC_test updated                         | rm:   14|add:    5|sta: DONE|
+test_palylist  Last update:                                        2026/12/19, 11:32:26
+|MusikFrosch_MUC updated                             | rm:   14|add:    5|sta: DONE|
+Get ready for the live gigs coming up in Munich throughout the month.  Last update:                                        2026/12/19, 11:32:33
+|finished                                                      |len:  992|sta: DONE|
+/home/a163/Repositories/musikfrosch/LOG/261219-11_31_13_a163_log.txt
 Run completed successfully.
-2026-12-18 22:07:32+0100 Current time:      Fri 18 Dec 22:07:32 CET 2026
-2026-12-18 22:07:32+0100 Selected window:   provided wake-up timestamp
-2026-12-18 22:07:32+0100 Next wake-up time: Sat 19 Dec 11:20:00 CET 2026
+2026-12-19 11:32:39+0100 Current time:      Sat 19 Dec 11:32:39 CET 2026
+2026-12-19 11:32:39+0100 Selected window:   provided wake-up timestamp
+2026-12-19 11:32:39+0100 Next wake-up time: Sat 19 Dec 15:26:00 CET 2026
 rtcwake: assuming RTC uses UTC ...
-rtcwake: wakeup using /dev/rtc0 at Sat Dec 19 10:20:00 2026
-2026-12-18 22:07:32+0100 rtcwake completed successfully.
+rtcwake: wakeup using /dev/rtc0 at Sat Dec 19 14:26:00 2026
+2026-12-19 11:32:39+0100 rtcwake completed successfully.
