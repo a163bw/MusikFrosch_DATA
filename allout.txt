@@ -1,7 +1,7 @@
 
 ===== MusikFrosch =====
-Run ID:             2026-12-24_19-03-15
-Current date/time:  Thu 24 Dec 19:03:15 CET 2026
+Run ID:             2026-12-24_22-06-16
+Current date/time:  Thu 24 Dec 22:06:16 CET 2026
 Host:               edge13-1
 User:               a163
 Project:            /home/a163/Repositories/musikfrosch
@@ -9,12 +9,12 @@ Data:               /home/a163/Repositories/MusikFrosch_DATA
 Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 
 ===== Running _main_.py =====
-|CREATE_Log                                                         261224-19_03_17|
+|CREATE_Log                                                         261224-22_06_18|
 |Work directory: /home/a163/Repositories/musikfrosch                               |
 |Running script: _main_.py                                                         |
 |Spotify token                                                 |nam:Musik|typ: user|
-scrapeSide:   0%|          | 0/7 [00:00<?, ?it/s]scrapeSide:  14%|█▍        | 1/7 [00:00<00:05,  1.09it/s]scrapeSide:  29%|██▊       | 2/7 [00:01<00:03,  1.29it/s]scrapeSide:  43%|████▎     | 3/7 [00:06<00:10,  2.56s/it]scrapeSide:  57%|█████▋    | 4/7 [00:08<00:07,  2.39s/it]scrapeSide:  71%|███████▏  | 5/7 [00:09<00:03,  1.97s/it]scrapeSide:  86%|████████▌ | 6/7 [00:12<00:02,  2.11s/it]scrapeSide: 100%|██████████| 7/7 [00:13<00:00,  1.80s/it]scrapeSide: 100%|██████████| 7/7 [00:13<00:00,  1.88s/it]
-scrapeEvent:   0%|          | 0/1026 [00:00<?, ?it/s]scrapeEvent:   4%|▎         | 38/1026 [00:00<00:16, 60.98it/s]scrapeEvent:   4%|▍         | 45/1026 [00:01<00:39, 24.81it/s]scrapeEvent:   6%|▌         | 57/1026 [00:01<00:37, 25.61it/s]scrapeEvent:   8%|▊         | 85/1026 [00:02<00:20, 45.06it/s]scrapeEvent:  16%|█▌        | 165/1026 [00:02<00:08, 95.69it/s]scrapeEvent:  27%|██▋       | 278/1026 [00:02<00:04, 156.54it/s]scrapeEvent:  29%|██▉       | 296/1026 [00:03<00:06, 108.31it/s]scrapeEvent:  31%|███       | 314/1026 [00:04<00:10, 68.44it/s] scrapeEvent:  38%|███▊      | 394/1026 [00:04<00:05, 112.55it/s]scrapeEvent:  43%|████▎     | 437/1026 [00:05<00:06, 92.88it/s] scrapeEvent:  44%|████▍     | 452/1026 [00:05<00:08, 69.28it/s]scrapeEvent:  58%|█████▊    | 600/1026 [00:06<00:03, 109.06it/s]scrapeEvent:  65%|██████▌   | 671/1026 [00:07<00:02, 122.70it/s]scrapeEvent:  67%|██████▋   | 686/1026 [00:07<00:03, 87.75it/s] scrapeEvent:  79%|███████▉  | 813/1026 [00:08<00:01, 122.59it/s]scrapeEvent:  84%|████████▎ | 858/1026 [00:08<00:01, 134.77it/s]scrapeEvent:  85%|████████▌ | 875/1026 [00:09<00:01, 98.29it/s] scrapeEvent:  92%|█████████▏| 944/1026 [00:11<00:01, 63.30it/s]scrapeEvent: 100%|██████████| 1026/1026 [00:11<00:00, 92.41it/s]
+scrapeSide:   0%|          | 0/7 [00:00<?, ?it/s]scrapeSide:  14%|█▍        | 1/7 [00:00<00:04,  1.29it/s]scrapeSide:  29%|██▊       | 2/7 [00:01<00:03,  1.40it/s]scrapeSide:  43%|████▎     | 3/7 [00:05<00:09,  2.45s/it]scrapeSide:  57%|█████▋    | 4/7 [00:07<00:05,  1.95s/it]scrapeSide:  71%|███████▏  | 5/7 [00:08<00:03,  1.72s/it]scrapeSide:  86%|████████▌ | 6/7 [00:10<00:01,  1.89s/it]scrapeSide: 100%|██████████| 7/7 [00:11<00:00,  1.63s/it]scrapeSide: 100%|██████████| 7/7 [00:11<00:00,  1.68s/it]
+scrapeEvent:   0%|          | 0/1026 [00:00<?, ?it/s]scrapeEvent:  10%|▉         | 100/1026 [00:00<00:05, 158.40it/s]scrapeEvent:  11%|█▏        | 116/1026 [00:01<00:12, 71.34it/s] scrapeEvent:  31%|███       | 315/1026 [00:02<00:04, 164.42it/s]scrapeEvent:  41%|████      | 418/1026 [00:02<00:03, 156.36it/s]scrapeEvent:  46%|████▌     | 473/1026 [00:03<00:03, 172.01it/s]scrapeEvent:  49%|████▉     | 503/1026 [00:03<00:04, 122.29it/s]scrapeEvent:  53%|█████▎    | 547/1026 [00:04<00:04, 102.51it/s]scrapeEvent:  55%|█████▍    | 562/1026 [00:04<00:05, 86.18it/s] scrapeEvent:  58%|█████▊    | 596/1026 [00:05<00:06, 70.70it/s]scrapeEvent:  64%|██████▎   | 654/1026 [00:05<00:03, 98.57it/s]scrapeEvent:  69%|██████▉   | 709/1026 [00:06<00:02, 106.09it/s]scrapeEvent:  78%|███████▊  | 798/1026 [00:06<00:01, 132.58it/s]scrapeEvent:  79%|███████▉  | 814/1026 [00:06<00:01, 124.16it/s]scrapeEvent:  81%|████████  | 828/1026 [00:07<00:02, 81.96it/s] scrapeEvent:  83%|████████▎ | 855/1026 [00:08<00:02, 66.60it/s]scrapeEvent:  85%|████████▌ | 876/1026 [00:09<00:04, 34.03it/s]scrapeEvent:  93%|█████████▎| 950/1026 [00:10<00:01, 53.92it/s]scrapeEvent:  96%|█████████▋| 988/1026 [00:11<00:00, 56.76it/s]scrapeEvent: 100%|██████████| 1026/1026 [00:11<00:00, 92.69it/s]
 |Event result report                                                               |
 | Domain                        | Event pages | Successful | Failed | Ratio |
 | ----------------------------- | ----------- | ---------- | ------ | ----- |
@@ -116,12 +116,12 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 |failed links:                                                                     |
 |https://www.universe.com/events/herz-uber-kopf-tourdates-2027-tickets-QGCFR1|
 |https://www.universe.com/events/yannick-de-la-peche-danke-mama-tickets-NV845W|
-addArtist:   0%|          | 0/1007 [00:00<?, ?it/s]addArtist: 100%|██████████| 1007/1007 [00:00<00:00, 151320.73it/s]
-addTracksOfArtist:   0%|          | 0/1007 [00:00<?, ?it/s]addTracksOfArtist:   1%|          | 11/1007 [00:00<00:57, 17.33it/s]addTracksOfArtist:   2%|▏         | 16/1007 [00:01<01:11, 13.79it/s]addTracksOfArtist:   5%|▍         | 50/1007 [00:01<00:24, 39.05it/s]addTracksOfArtist:   7%|▋         | 71/1007 [00:02<00:34, 27.28it/s]addTracksOfArtist:   8%|▊         | 79/1007 [00:03<00:38, 23.80it/s]addTracksOfArtist:   8%|▊         | 85/1007 [00:03<00:43, 21.08it/s]addTracksOfArtist:  13%|█▎        | 127/1007 [00:04<00:27, 31.89it/s]addTracksOfArtist:  17%|█▋        | 171/1007 [00:05<00:18, 44.31it/s]addTracksOfArtist:  18%|█▊        | 184/1007 [00:05<00:21, 37.44it/s]addTracksOfArtist:  19%|█▉        | 193/1007 [00:06<00:24, 33.39it/s]addTracksOfArtist:  20%|██        | 205/1007 [00:07<00:31, 25.22it/s]addTracksOfArtist:  22%|██▏       | 221/1007 [00:07<00:28, 27.50it/s]addTracksOfArtist:  25%|██▍       | 251/1007 [00:08<00:20, 36.63it/s]addTracksOfArtist:  29%|██▉       | 291/1007 [00:08<00:14, 49.52it/s]addTracksOfArtist:  29%|██▉       | 297/1007 [00:08<00:18, 38.90it/s]addTracksOfArtist:  48%|████▊     | 488/1007 [00:09<00:03, 142.55it/s]addTracksOfArtist:  57%|█████▋    | 569/1007 [00:09<00:02, 153.42it/s]addTracksOfArtist:  58%|█████▊    | 586/1007 [00:10<00:04, 90.87it/s] addTracksOfArtist:  59%|█████▉    | 598/1007 [00:11<00:05, 75.58it/s]addTracksOfArtist:  64%|██████▎   | 640/1007 [00:11<00:04, 80.08it/s]addTracksOfArtist:  68%|██████▊   | 686/1007 [00:12<00:03, 85.01it/s]addTracksOfArtist:  69%|██████▉   | 696/1007 [00:13<00:05, 52.91it/s]addTracksOfArtist:  70%|██████▉   | 703/1007 [00:13<00:06, 43.98it/s]addTracksOfArtist:  77%|███████▋  | 780/1007 [00:14<00:03, 75.00it/s]addTracksOfArtist:  83%|████████▎ | 834/1007 [00:14<00:01, 86.72it/s]addTracksOfArtist: 100%|██████████| 1007/1007 [00:14<00:00, 69.44it/s]
-addTrackListOfEvents:   0%|          | 0/1007 [00:00<?, ?it/s]addTrackListOfEvents: 100%|██████████| 1007/1007 [00:00<00:00, 18449.59it/s]
+addArtist:   0%|          | 0/1007 [00:00<?, ?it/s]addArtist: 100%|██████████| 1007/1007 [00:00<00:00, 151575.96it/s]
+addTracksOfArtist:   0%|          | 0/1007 [00:00<?, ?it/s]addTracksOfArtist:   1%|          | 11/1007 [00:00<00:56, 17.76it/s]addTracksOfArtist:   2%|▏         | 16/1007 [00:01<01:12, 13.71it/s]addTracksOfArtist:   5%|▍         | 50/1007 [00:01<00:24, 38.80it/s]addTracksOfArtist:   7%|▋         | 70/1007 [00:02<00:35, 26.13it/s]addTracksOfArtist:   8%|▊         | 80/1007 [00:03<00:37, 24.76it/s]addTracksOfArtist:   8%|▊         | 85/1007 [00:03<00:43, 21.17it/s]addTracksOfArtist:  13%|█▎        | 128/1007 [00:04<00:27, 32.18it/s]addTracksOfArtist:  17%|█▋        | 171/1007 [00:05<00:17, 46.86it/s]addTracksOfArtist:  18%|█▊        | 183/1007 [00:05<00:19, 42.04it/s]addTracksOfArtist:  19%|█▉        | 191/1007 [00:05<00:22, 35.51it/s]addTracksOfArtist:  20%|██        | 205/1007 [00:06<00:31, 25.73it/s]addTracksOfArtist:  22%|██▏       | 221/1007 [00:07<00:28, 28.01it/s]addTracksOfArtist:  25%|██▌       | 253/1007 [00:07<00:19, 37.90it/s]addTracksOfArtist:  29%|██▉       | 291/1007 [00:08<00:14, 49.02it/s]addTracksOfArtist:  29%|██▉       | 297/1007 [00:08<00:19, 35.69it/s]addTracksOfArtist:  49%|████▊     | 489/1007 [00:09<00:03, 132.70it/s]addTracksOfArtist:  57%|█████▋    | 571/1007 [00:09<00:02, 145.68it/s]addTracksOfArtist:  58%|█████▊    | 587/1007 [00:10<00:04, 88.32it/s] addTracksOfArtist:  59%|█████▉    | 599/1007 [00:11<00:05, 74.26it/s]addTracksOfArtist:  64%|██████▍   | 642/1007 [00:11<00:05, 72.35it/s]addTracksOfArtist:  68%|██████▊   | 686/1007 [00:12<00:04, 76.76it/s]addTracksOfArtist:  69%|██████▉   | 695/1007 [00:13<00:06, 48.32it/s]addTracksOfArtist:  70%|██████▉   | 702/1007 [00:13<00:07, 40.80it/s]addTracksOfArtist:  78%|███████▊  | 781/1007 [00:14<00:03, 72.82it/s]addTracksOfArtist:  83%|████████▎ | 834/1007 [00:14<00:02, 84.38it/s]addTracksOfArtist: 100%|██████████| 1007/1007 [00:14<00:00, 68.30it/s]
+addTrackListOfEvents:   0%|          | 0/1007 [00:00<?, ?it/s]addTrackListOfEvents: 100%|██████████| 1007/1007 [00:00<00:00, 18549.09it/s]
 
 
-|CREATE_Log                                                         261224-19_03_17|
+|CREATE_Log                                                         261224-22_06_18|
 |Work directory: /home/a163/Repositories/musikfrosch                               |
 |Running script: _main_.py                                                         |
 |Spotify token                                                 |nam:Musik|typ: user|
@@ -235,25 +235,25 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 |MusikFrosch_MUC updated                             | rm:    0|add:    0|sta: DONE|
 |finished                                                      |len: 1007|sta: DONE|
 |Feierwerk | MusikFrosch_MUC updated                 | rm:    0|add:    0|sta: DONE|
-The MusikFrosch is saying that some legends will be hitting the feierwerk stage in the next 3 months. Don't miss out!  Last update:                                        2026/12/24, 19:03:58
+The MusikFrosch is saying that some legends will be hitting the feierwerk stage in the next 3 months. Don't miss out!  Last update:                                        2026/12/24, 22:06:58
 |M<3 | MusikFrosch_MUC updated                       | rm:    0|add:    0|sta: DONE|
-Who's rocking the stage next at Milla Club?  Last update:                                        2026/12/24, 19:04:04
+Who's rocking the stage next at Milla Club?  Last update:                                        2026/12/24, 22:07:04
 |weekend | MusikFrosch_MUC updated                   | rm:    0|add:    0|sta: DONE|
-Ready to make the weekend epic? Check out the live gigs in Munich.  Last update:                                        2026/12/24, 19:04:09
+Ready to make the weekend epic? Check out the live gigs in Munich.  Last update:                                        2026/12/24, 22:07:09
 |last minute | MusikFrosch_MUC updated               | rm:    0|add:    0|sta: DONE|
-Hunting for incredible music tonight? Dive into this collection of today’s and tomorrow’s live gigs in Munich.  Last update:                                        2026/12/24, 19:04:15
+Hunting for incredible music tonight? Dive into this collection of today’s and tomorrow’s live gigs in Munich.  Last update:                                        2026/12/24, 22:07:15
 |early bird | MusikFrosch_MUC updated                | rm:    0|add:    0|sta: DONE|
-Ensure you get your pre-sales for live acts in Munich! Here’s a collection of gigs happening two months from now.  Last update:                                        2026/12/24, 19:04:21
+Ensure you get your pre-sales for live acts in Munich! Here’s a collection of gigs happening two months from now.  Last update:                                        2026/12/24, 22:07:21
 |MusikFrosch_MC_test updated                         | rm:    0|add:    0|sta: DONE|
-test_palylist  Last update:                                        2026/12/24, 19:04:26
+test_palylist  Last update:                                        2026/12/24, 22:07:27
 |MusikFrosch_MUC updated                             | rm:    0|add:    0|sta: DONE|
-Get ready for the live gigs coming up in Munich throughout the month.  Last update:                                        2026/12/24, 19:04:32
+Get ready for the live gigs coming up in Munich throughout the month.  Last update:                                        2026/12/24, 22:07:33
 |finished                                                      |len: 1007|sta: DONE|
-/home/a163/Repositories/musikfrosch/LOG/261224-19_03_17_a163_log.txt
+/home/a163/Repositories/musikfrosch/LOG/261224-22_06_18_a163_log.txt
 Run completed successfully.
-2026-12-24 19:04:38+0100 Current time:      Thu 24 Dec 19:04:38 CET 2026
-2026-12-24 19:04:38+0100 Selected window:   provided wake-up timestamp
-2026-12-24 19:04:38+0100 Next wake-up time: Thu 24 Dec 21:55:00 CET 2026
+2026-12-24 22:07:38+0100 Current time:      Thu 24 Dec 22:07:38 CET 2026
+2026-12-24 22:07:38+0100 Selected window:   provided wake-up timestamp
+2026-12-24 22:07:38+0100 Next wake-up time: Fri 25 Dec 11:02:00 CET 2026
 rtcwake: assuming RTC uses UTC ...
-rtcwake: wakeup using /dev/rtc0 at Thu Dec 24 20:55:00 2026
-2026-12-24 19:04:38+0100 rtcwake completed successfully.
+rtcwake: wakeup using /dev/rtc0 at Fri Dec 25 10:02:00 2026
+2026-12-24 22:07:38+0100 rtcwake completed successfully.
