@@ -1,7 +1,7 @@
 
 ===== MusikFrosch =====
-Run ID:             2026-12-31_22-06-14
-Current date/time:  Thu 31 Dec 22:06:14 CET 2026
+Run ID:             2027-01-01_11-25-18
+Current date/time:  Fri  1 Jan 11:25:18 CET 2027
 Host:               edge13-1
 User:               a163
 Project:            /home/a163/Repositories/musikfrosch
@@ -9,18 +9,18 @@ Data:               /home/a163/Repositories/MusikFrosch_DATA
 Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 
 ===== Running _main_.py =====
-|CREATE_Log                                                         261231-22_06_16|
+|CREATE_Log                                                         270101-11_25_20|
 |Work directory: /home/a163/Repositories/musikfrosch                               |
 |Running script: _main_.py                                                         |
 |Spotify token                                                 |nam:Musik|typ: user|
-scrapeSide:   0%|          | 0/7 [00:00<?, ?it/s]scrapeSide:  14%|█▍        | 1/7 [00:00<00:05,  1.15it/s]scrapeSide:  29%|██▊       | 2/7 [00:02<00:06,  1.27s/it]scrapeSide:  43%|████▎     | 3/7 [00:06<00:10,  2.67s/it]scrapeSide:  57%|█████▋    | 4/7 [00:07<00:06,  2.09s/it]scrapeSide:  71%|███████▏  | 5/7 [00:09<00:03,  1.81s/it]scrapeSide:  86%|████████▌ | 6/7 [00:11<00:01,  1.96s/it]scrapeSide: 100%|██████████| 7/7 [00:12<00:00,  1.72s/it]scrapeSide: 100%|██████████| 7/7 [00:12<00:00,  1.82s/it]
-scrapeEvent:   0%|          | 0/1021 [00:00<?, ?it/s]scrapeEvent:   6%|▌         | 61/1021 [00:00<00:10, 90.38it/s]scrapeEvent:  14%|█▍        | 141/1021 [00:01<00:08, 108.86it/s]scrapeEvent:  15%|█▌        | 154/1021 [00:01<00:12, 70.72it/s] scrapeEvent:  24%|██▍       | 248/1021 [00:02<00:08, 90.55it/s]scrapeEvent:  46%|████▌     | 469/1021 [00:04<00:04, 128.80it/s]scrapeEvent:  57%|█████▋    | 578/1021 [00:04<00:03, 140.63it/s]scrapeEvent:  67%|██████▋   | 681/1021 [00:04<00:01, 179.24it/s]scrapeEvent:  76%|███████▌  | 771/1021 [00:05<00:01, 213.63it/s]scrapeEvent:  79%|███████▊  | 803/1021 [00:05<00:01, 204.92it/s]scrapeEvent:  86%|████████▋ | 883/1021 [00:05<00:00, 181.21it/s]scrapeEvent:  91%|█████████▏| 933/1021 [00:06<00:00, 132.95it/s]scrapeEvent:  96%|█████████▌| 977/1021 [00:07<00:00, 105.51it/s]scrapeEvent:  97%|█████████▋| 994/1021 [00:08<00:00, 79.95it/s] scrapeEvent: 100%|██████████| 1021/1021 [00:08<00:00, 126.98it/s]
+scrapeSide:   0%|          | 0/7 [00:00<?, ?it/s]scrapeSide:  14%|█▍        | 1/7 [00:00<00:05,  1.06it/s]scrapeSide:  29%|██▊       | 2/7 [00:02<00:06,  1.32s/it]scrapeSide:  43%|████▎     | 3/7 [00:06<00:10,  2.73s/it]scrapeSide:  57%|█████▋    | 4/7 [00:08<00:07,  2.44s/it]scrapeSide:  71%|███████▏  | 5/7 [00:10<00:04,  2.04s/it]scrapeSide:  86%|████████▌ | 6/7 [00:12<00:02,  2.15s/it]scrapeSide: 100%|██████████| 7/7 [00:13<00:00,  1.84s/it]scrapeSide: 100%|██████████| 7/7 [00:13<00:00,  1.97s/it]
+scrapeEvent:   0%|          | 0/1022 [00:00<?, ?it/s]scrapeEvent:   3%|▎         | 28/1022 [00:00<00:21, 46.48it/s]scrapeEvent:  12%|█▏        | 126/1022 [00:01<00:07, 112.26it/s]scrapeEvent:  14%|█▎        | 138/1022 [00:01<00:12, 68.79it/s] scrapeEvent:  30%|██▉       | 303/1022 [00:02<00:04, 144.75it/s]scrapeEvent:  31%|███       | 318/1022 [00:03<00:07, 94.19it/s] scrapeEvent:  45%|████▌     | 463/1022 [00:03<00:03, 176.60it/s]scrapeEvent:  48%|████▊     | 494/1022 [00:04<00:04, 129.58it/s]scrapeEvent:  50%|█████     | 516/1022 [00:04<00:05, 85.44it/s] scrapeEvent:  66%|██████▌   | 675/1022 [00:05<00:02, 129.36it/s]scrapeEvent:  83%|████████▎ | 851/1022 [00:06<00:01, 152.52it/s]scrapeEvent:  85%|████████▌ | 870/1022 [00:08<00:01, 86.38it/s] scrapeEvent:  88%|████████▊ | 904/1022 [00:08<00:01, 93.06it/s]scrapeEvent:  96%|█████████▋| 984/1022 [00:09<00:00, 98.19it/s]scrapeEvent:  98%|█████████▊| 1006/1022 [00:09<00:00, 99.33it/s]scrapeEvent: 100%|██████████| 1022/1022 [00:09<00:00, 110.02it/s]
 |Event result report                                                               |
 | Domain                        | Event pages | Successful | Failed | Ratio |
 | ----------------------------- | ----------- | ---------- | ------ | ----- |
 | clubzwei.reservix.de          | 1           | 0          | 1      | 0.00  |
 | eventim.de                    | 1           | 0          | 1      | 0.00  |
-| feierwerk.de                  | 137         | 133        | 4      | 0.97  |
+| feierwerk.de                  | 138         | 133        | 5      | 0.96  |
 | heppel-ettlich.de             | 7           | 6          | 1      | 0.86  |
 | import-export.cc              | 140         | 140        | 0      | 1.00  |
 | loveletters2027.eventbrite.de | 1           | 0          | 1      | 0.00  |
@@ -34,13 +34,13 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 | tickets.fabirommel.com        | 2           | 2          | 0      | 1.00  |
 | universe.com                  | 2           | 0          | 2      | 0.00  |
 | yesticket.org                 | 22          | 22         | 0      | 1.00  |
-| Total                         | 1021        | 1007       | 14     | 0.99  |
+| Total                         | 1022        | 1007       | 15     | 0.99  |
 |EventPageScraper function report (failed / calls)                                 |
 | Domain                        | Event pages | _artist_items | artist | date    | event   | location | type   | _event_data | _info | _info_lines | _root |
 | ----------------------------- | ----------- | ------------- | ------ | ------- | ------- | -------- | ------ | ----------- | ----- | ----------- | ----- |
 | clubzwei.reservix.de          | 1           | 0 / 0         | 0 / 0  | 1 / 1   | 1 / 1   | 1 / 1    | 0 / 1  | 0 / 4       | -     | -           | -     |
 | eventim.de                    | 1           | 0 / 0         | 0 / 0  | 0 / 0   | 0 / 0   | 0 / 0    | 0 / 0  | 0 / 0       | -     | -           | -     |
-| feierwerk.de                  | 137         | 0 / 4         | 1 / 4  | 4 / 4   | 1 / 4   | 0 / 4    | 0 / 4  | -           | -     | -           | -     |
+| feierwerk.de                  | 138         | 0 / 5         | 1 / 5  | 4 / 5   | 2 / 5   | 0 / 5    | 0 / 5  | -           | -     | -           | -     |
 | heppel-ettlich.de             | 7           | 0 / 0         | 0 / 0  | 1 / 1   | 1 / 1   | 1 / 1    | 0 / 1  | 0 / 5       | -     | -           | -     |
 | import-export.cc              | 140         | 0 / 0         | 0 / 0  | 0 / 0   | 0 / 0   | 0 / 0    | 0 / 0  | -           | 0 / 0 | -           | 0 / 0 |
 | loveletters2027.eventbrite.de | 1           | -             | -      | -       | -       | -        | -      | -           | -     | -           | -     |
@@ -54,7 +54,7 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 | tickets.fabirommel.com        | 2           | -             | -      | -       | -       | -        | -      | -           | -     | -           | -     |
 | universe.com                  | 2           | 0 / 0         | 0 / 0  | 2 / 2   | 2 / 2   | 2 / 2    | 0 / 2  | 0 / 8       | -     | -           | -     |
 | yesticket.org                 | 22          | 0 / 0         | 0 / 0  | 0 / 0   | 0 / 0   | 0 / 0    | 0 / 0  | -           | 0 / 0 | -           | -     |
-| Total                         | 1021        | 0 / 6         | 1 / 6  | 10 / 10 | 10 / 13 | 6 / 10   | 1 / 10 | 0 / 23      | 0 / 0 | 0 / 0       | 0 / 0 |
+| Total                         | 1022        | 0 / 7         | 1 / 7  | 10 / 11 | 11 / 14 | 6 / 11   | 1 / 11 | 0 / 23      | 0 / 0 | 0 / 0       | 0 / 0 |
 |Failed event URLs and functions                                                   |
 | Event URL                                                                              | Failed functions            |
 | -------------------------------------------------------------------------------------- | --------------------------- |
@@ -63,6 +63,7 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 | https://loveletters2027.eventbrite.de/                                                 | EventPageScraper.__init__   |
 | https://loveyourartist.com/de/events/ben-camden-16-uhr-munchen-E5NX087                 | date, event, location, type |
 | https://shop.copilot.events/targetconcerts/events/53c754a0-ac55-43ed-895c-6ad275ef71fd | EventPageScraper.__init__   |
+| https://www.feierwerk.de/konzert-kulturprogramm/detail/06-02-2027_szene-check-0        | event                       |
 | https://www.feierwerk.de/konzert-kulturprogramm/detail/24-01-2027_1verse               | date                        |
 | https://www.feierwerk.de/konzert-kulturprogramm/detail/25-01-2027_cheers-ausgabe-42-0  | artist, date                |
 | https://www.feierwerk.de/konzert-kulturprogramm/detail/27-01-2027_rory                 | date                        |
@@ -102,12 +103,12 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 |failed links:                                                                     |
 |https://www.universe.com/events/herz-uber-kopf-tourdates-2027-tickets-QGCFR1|
 |https://www.universe.com/events/yannick-de-la-peche-danke-mama-tickets-NV845W|
-addArtist:   0%|          | 0/1007 [00:00<?, ?it/s]addArtist: 100%|██████████| 1007/1007 [00:00<00:00, 152171.21it/s]
-addTracksOfArtist:   0%|          | 0/1007 [00:00<?, ?it/s]addTracksOfArtist:   1%|          | 11/1007 [00:00<00:53, 18.60it/s]addTracksOfArtist:   2%|▏         | 16/1007 [00:01<01:08, 14.48it/s]addTracksOfArtist:   5%|▍         | 50/1007 [00:01<00:23, 40.11it/s]addTracksOfArtist:   7%|▋         | 70/1007 [00:02<00:31, 30.11it/s]addTracksOfArtist:   8%|▊         | 81/1007 [00:02<00:32, 28.55it/s]addTracksOfArtist:   8%|▊         | 85/1007 [00:03<00:40, 23.01it/s]addTracksOfArtist:  13%|█▎        | 128/1007 [00:04<00:26, 33.35it/s]addTracksOfArtist:  17%|█▋        | 172/1007 [00:04<00:17, 48.58it/s]addTracksOfArtist:  18%|█▊        | 185/1007 [00:05<00:18, 43.43it/s]addTracksOfArtist:  19%|█▉        | 192/1007 [00:05<00:27, 29.71it/s]addTracksOfArtist:  20%|██        | 205/1007 [00:06<00:34, 23.28it/s]addTracksOfArtist:  22%|██▏       | 221/1007 [00:07<00:30, 25.91it/s]addTracksOfArtist:  25%|██▌       | 255/1007 [00:07<00:20, 36.95it/s]addTracksOfArtist:  29%|██▉       | 291/1007 [00:08<00:15, 45.91it/s]addTracksOfArtist:  29%|██▉       | 297/1007 [00:08<00:18, 37.58it/s]addTracksOfArtist:  49%|████▊     | 489/1007 [00:09<00:03, 141.14it/s]addTracksOfArtist:  56%|█████▋    | 568/1007 [00:09<00:03, 143.26it/s]addTracksOfArtist:  58%|█████▊    | 584/1007 [00:10<00:04, 89.36it/s] addTracksOfArtist:  59%|█████▉    | 596/1007 [00:11<00:05, 74.94it/s]addTracksOfArtist:  64%|██████▎   | 640/1007 [00:11<00:04, 80.62it/s]addTracksOfArtist:  68%|██████▊   | 686/1007 [00:12<00:03, 86.53it/s]addTracksOfArtist:  69%|██████▉   | 696/1007 [00:12<00:05, 54.14it/s]addTracksOfArtist:  70%|██████▉   | 703/1007 [00:13<00:06, 45.15it/s]addTracksOfArtist:  78%|███████▊  | 781/1007 [00:13<00:02, 77.68it/s]addTracksOfArtist:  83%|████████▎ | 834/1007 [00:14<00:01, 88.44it/s]addTracksOfArtist: 100%|██████████| 1007/1007 [00:14<00:00, 70.41it/s]
-addTrackListOfEvents:   0%|          | 0/1007 [00:00<?, ?it/s]addTrackListOfEvents: 100%|██████████| 1007/1007 [00:00<00:00, 18695.31it/s]
+addArtist:   0%|          | 0/1008 [00:00<?, ?it/s]addArtist:  70%|███████   | 708/1008 [00:02<00:01, 292.75it/s]addArtist: 100%|██████████| 1008/1008 [00:02<00:00, 416.34it/s]
+addTracksOfArtist:   0%|          | 0/1008 [00:00<?, ?it/s]addTracksOfArtist:   1%|          | 11/1008 [00:00<01:06, 14.96it/s]addTracksOfArtist:   2%|▏         | 16/1008 [00:01<01:16, 12.96it/s]addTracksOfArtist:   5%|▌         | 51/1008 [00:01<00:24, 38.35it/s]addTracksOfArtist:   7%|▋         | 71/1008 [00:02<00:35, 26.41it/s]addTracksOfArtist:   8%|▊         | 82/1008 [00:03<00:37, 24.99it/s]addTracksOfArtist:   8%|▊         | 85/1008 [00:03<00:45, 20.10it/s]addTracksOfArtist:  13%|█▎        | 128/1008 [00:04<00:27, 31.73it/s]addTracksOfArtist:  17%|█▋        | 172/1008 [00:05<00:17, 46.65it/s]addTracksOfArtist:  18%|█▊        | 185/1008 [00:05<00:19, 42.12it/s]addTracksOfArtist:  19%|█▉        | 193/1008 [00:06<00:22, 35.50it/s]addTracksOfArtist:  20%|██        | 205/1008 [00:06<00:31, 25.68it/s]addTracksOfArtist:  22%|██▏       | 222/1008 [00:07<00:27, 28.53it/s]addTracksOfArtist:  25%|██▍       | 250/1008 [00:07<00:20, 36.97it/s]addTracksOfArtist:  29%|██▉       | 291/1008 [00:08<00:14, 51.19it/s]addTracksOfArtist:  29%|██▉       | 297/1008 [00:08<00:18, 39.03it/s]addTracksOfArtist:  49%|████▊     | 489/1008 [00:09<00:03, 144.15it/s]addTracksOfArtist:  56%|█████▋    | 569/1008 [00:09<00:02, 153.92it/s]addTracksOfArtist:  58%|█████▊    | 586/1008 [00:10<00:04, 89.10it/s] addTracksOfArtist:  59%|█████▉    | 599/1008 [00:11<00:05, 72.55it/s]addTracksOfArtist:  63%|██████▎   | 639/1008 [00:11<00:05, 66.78it/s]addTracksOfArtist:  68%|██████▊   | 686/1008 [00:12<00:04, 74.21it/s]addTracksOfArtist:  69%|██████▉   | 695/1008 [00:13<00:07, 42.26it/s]addTracksOfArtist:  70%|██████▉   | 702/1008 [00:14<00:08, 36.72it/s]addTracksOfArtist:  70%|███████   | 708/1008 [00:16<00:16, 18.69it/s]addTracksOfArtist:  77%|███████▋  | 781/1008 [00:16<00:05, 40.69it/s]addTracksOfArtist:  83%|████████▎ | 835/1008 [00:17<00:03, 55.02it/s]addTracksOfArtist: 100%|██████████| 1008/1008 [00:17<00:00, 59.26it/s]
+addTrackListOfEvents:   0%|          | 0/1008 [00:00<?, ?it/s]addTrackListOfEvents: 100%|██████████| 1008/1008 [00:00<00:00, 17683.27it/s]
 
 
-|CREATE_Log                                                         261231-22_06_16|
+|CREATE_Log                                                         270101-11_25_20|
 |Work directory: /home/a163/Repositories/musikfrosch                               |
 |Running script: _main_.py                                                         |
 |Spotify token                                                 |nam:Musik|typ: user|
@@ -116,7 +117,7 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 | ----------------------------- | ----------- | ---------- | ------ | ----- |
 | clubzwei.reservix.de          | 1           | 0          | 1      | 0.00  |
 | eventim.de                    | 1           | 0          | 1      | 0.00  |
-| feierwerk.de                  | 137         | 133        | 4      | 0.97  |
+| feierwerk.de                  | 138         | 133        | 5      | 0.96  |
 | heppel-ettlich.de             | 7           | 6          | 1      | 0.86  |
 | import-export.cc              | 140         | 140        | 0      | 1.00  |
 | loveletters2027.eventbrite.de | 1           | 0          | 1      | 0.00  |
@@ -130,13 +131,13 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 | tickets.fabirommel.com        | 2           | 2          | 0      | 1.00  |
 | universe.com                  | 2           | 0          | 2      | 0.00  |
 | yesticket.org                 | 22          | 22         | 0      | 1.00  |
-| Total                         | 1021        | 1007       | 14     | 0.99  |
+| Total                         | 1022        | 1007       | 15     | 0.99  |
 |EventPageScraper function report (failed / calls)                                 |
 | Domain                        | Event pages | _artist_items | artist | date    | event   | location | type   | _event_data | _info | _info_lines | _root |
 | ----------------------------- | ----------- | ------------- | ------ | ------- | ------- | -------- | ------ | ----------- | ----- | ----------- | ----- |
 | clubzwei.reservix.de          | 1           | 0 / 0         | 0 / 0  | 1 / 1   | 1 / 1   | 1 / 1    | 0 / 1  | 0 / 4       | -     | -           | -     |
 | eventim.de                    | 1           | 0 / 0         | 0 / 0  | 0 / 0   | 0 / 0   | 0 / 0    | 0 / 0  | 0 / 0       | -     | -           | -     |
-| feierwerk.de                  | 137         | 0 / 4         | 1 / 4  | 4 / 4   | 1 / 4   | 0 / 4    | 0 / 4  | -           | -     | -           | -     |
+| feierwerk.de                  | 138         | 0 / 5         | 1 / 5  | 4 / 5   | 2 / 5   | 0 / 5    | 0 / 5  | -           | -     | -           | -     |
 | heppel-ettlich.de             | 7           | 0 / 0         | 0 / 0  | 1 / 1   | 1 / 1   | 1 / 1    | 0 / 1  | 0 / 5       | -     | -           | -     |
 | import-export.cc              | 140         | 0 / 0         | 0 / 0  | 0 / 0   | 0 / 0   | 0 / 0    | 0 / 0  | -           | 0 / 0 | -           | 0 / 0 |
 | loveletters2027.eventbrite.de | 1           | -             | -      | -       | -       | -        | -      | -           | -     | -           | -     |
@@ -150,7 +151,7 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 | tickets.fabirommel.com        | 2           | -             | -      | -       | -       | -        | -      | -           | -     | -           | -     |
 | universe.com                  | 2           | 0 / 0         | 0 / 0  | 2 / 2   | 2 / 2   | 2 / 2    | 0 / 2  | 0 / 8       | -     | -           | -     |
 | yesticket.org                 | 22          | 0 / 0         | 0 / 0  | 0 / 0   | 0 / 0   | 0 / 0    | 0 / 0  | -           | 0 / 0 | -           | -     |
-| Total                         | 1021        | 0 / 6         | 1 / 6  | 10 / 10 | 10 / 13 | 6 / 10   | 1 / 10 | 0 / 23      | 0 / 0 | 0 / 0       | 0 / 0 |
+| Total                         | 1022        | 0 / 7         | 1 / 7  | 10 / 11 | 11 / 14 | 6 / 11   | 1 / 11 | 0 / 23      | 0 / 0 | 0 / 0       | 0 / 0 |
 |Failed event URLs and functions                                                   |
 | Event URL                                                                              | Failed functions            |
 | -------------------------------------------------------------------------------------- | --------------------------- |
@@ -159,6 +160,7 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 | https://loveletters2027.eventbrite.de/                                                 | EventPageScraper.__init__   |
 | https://loveyourartist.com/de/events/ben-camden-16-uhr-munchen-E5NX087                 | date, event, location, type |
 | https://shop.copilot.events/targetconcerts/events/53c754a0-ac55-43ed-895c-6ad275ef71fd | EventPageScraper.__init__   |
+| https://www.feierwerk.de/konzert-kulturprogramm/detail/06-02-2027_szene-check-0        | event                       |
 | https://www.feierwerk.de/konzert-kulturprogramm/detail/24-01-2027_1verse               | date                        |
 | https://www.feierwerk.de/konzert-kulturprogramm/detail/25-01-2027_cheers-ausgabe-42-0  | artist, date                |
 | https://www.feierwerk.de/konzert-kulturprogramm/detail/27-01-2027_rory                 | date                        |
@@ -198,34 +200,31 @@ Python:             /home/a163/Repositories/musikfrosch/.venv/bin/python
 |failed links:                                                                     |
 |https://www.universe.com/events/herz-uber-kopf-tourdates-2027-tickets-QGCFR1|
 |https://www.universe.com/events/yannick-de-la-peche-danke-mama-tickets-NV845W|
-|Feierwerk | MusikFrosch_MUC updated                 | rm:    0|add:    0|sta: DONE|
+|Feierwerk | MusikFrosch_MUC updated                 | rm:    0|add:    3|sta: DONE|
 |M<3 | MusikFrosch_MUC updated                       | rm:    0|add:    0|sta: DONE|
-|weekend | MusikFrosch_MUC updated                   | rm:    0|add:    0|sta: DONE|
 |last minute | MusikFrosch_MUC updated               | rm:    0|add:    0|sta: DONE|
-|early bird | MusikFrosch_MUC updated                | rm:    0|add:    0|sta: DONE|
-|MusikFrosch_MC_test updated                         | rm:    0|add:    0|sta: DONE|
-|MusikFrosch_MUC updated                             | rm:    0|add:    0|sta: DONE|
-|finished                                                      |len: 1007|sta: DONE|
-|Feierwerk | MusikFrosch_MUC updated                 | rm:    0|add:    0|sta: DONE|
-The MusikFrosch is saying that some legends will be hitting the feierwerk stage in the next 3 months. Don't miss out!  Last update:                                        2026/12/31, 22:06:53
+|early bird | MusikFrosch_MUC updated                | rm:   11|add:    0|sta: DONE|
+|MusikFrosch_MC_test updated                         | rm:    0|add:    6|sta: DONE|
+|MusikFrosch_MUC updated                             | rm:    0|add:    6|sta: DONE|
+|finished                                                      |len: 1008|sta: DONE|
+|Feierwerk | MusikFrosch_MUC updated                 | rm:    0|add:    3|sta: DONE|
+The MusikFrosch is saying that some legends will be hitting the feierwerk stage in the next 3 months. Don't miss out!  Last update:                                        2027/01/01, 11:26:06
 |M<3 | MusikFrosch_MUC updated                       | rm:    0|add:    0|sta: DONE|
-Who's rocking the stage next at Milla Club?  Last update:                                        2026/12/31, 22:06:59
-|weekend | MusikFrosch_MUC updated                   | rm:    0|add:    0|sta: DONE|
-Ready to make the weekend epic? Check out the live gigs in Munich.  Last update:                                        2026/12/31, 22:07:04
+Who's rocking the stage next at Milla Club?  Last update:                                        2027/01/01, 11:26:12
 |last minute | MusikFrosch_MUC updated               | rm:    0|add:    0|sta: DONE|
-Hunting for incredible music tonight? Dive into this collection of today’s and tomorrow’s live gigs in Munich.  Last update:                                        2026/12/31, 22:07:10
-|early bird | MusikFrosch_MUC updated                | rm:    0|add:    0|sta: DONE|
-Ensure you get your pre-sales for live acts in Munich! Here’s a collection of gigs happening two months from now.  Last update:                                        2026/12/31, 22:07:16
-|MusikFrosch_MC_test updated                         | rm:    0|add:    0|sta: DONE|
-test_palylist  Last update:                                        2026/12/31, 22:07:22
-|MusikFrosch_MUC updated                             | rm:    0|add:    0|sta: DONE|
-Get ready for the live gigs coming up in Munich throughout the month.  Last update:                                        2026/12/31, 22:07:28
-|finished                                                      |len: 1007|sta: DONE|
-/home/a163/Repositories/musikfrosch/LOG/261231-22_06_16_a163_log.txt
+Hunting for incredible music tonight? Dive into this collection of today’s and tomorrow’s live gigs in Munich.  Last update:                                        2027/01/01, 11:26:17
+|early bird | MusikFrosch_MUC updated                | rm:   11|add:    0|sta: DONE|
+Ensure you get your pre-sales for live acts in Munich! Here’s a collection of gigs happening two months from now.  Last update:                                        2027/01/01, 11:26:24
+|MusikFrosch_MC_test updated                         | rm:    0|add:    6|sta: DONE|
+test_palylist  Last update:                                        2027/01/01, 11:26:30
+|MusikFrosch_MUC updated                             | rm:    0|add:    6|sta: DONE|
+Get ready for the live gigs coming up in Munich throughout the month.  Last update:                                        2027/01/01, 11:26:36
+|finished                                                      |len: 1008|sta: DONE|
+/home/a163/Repositories/musikfrosch/LOG/270101-11_25_20_a163_log.txt
 Run completed successfully.
-2026-12-31 22:07:33+0100 Current time:      Thu 31 Dec 22:07:33 CET 2026
-2026-12-31 22:07:33+0100 Selected window:   provided wake-up timestamp
-2026-12-31 22:07:33+0100 Next wake-up time: Fri  1 Jan 11:14:00 CET 2027
+2027-01-01 11:26:42+0100 Current time:      Fri  1 Jan 11:26:42 CET 2027
+2027-01-01 11:26:42+0100 Selected window:   provided wake-up timestamp
+2027-01-01 11:26:42+0100 Next wake-up time: Fri  1 Jan 14:08:00 CET 2027
 rtcwake: assuming RTC uses UTC ...
-rtcwake: wakeup using /dev/rtc0 at Fri Jan  1 10:14:00 2027
-2026-12-31 22:07:33+0100 rtcwake completed successfully.
+rtcwake: wakeup using /dev/rtc0 at Fri Jan  1 13:08:00 2027
+2027-01-01 11:26:42+0100 rtcwake completed successfully.
